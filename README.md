@@ -49,3 +49,33 @@ python -B outputs/guard_v2_4b_test_261/recompute.py
 ## 运行单模型
 
 [权重清单](weights.json) 记录各文件摘要和重复路径。发布包包含项目微调的 LoRA、原判别头参数及各步快照。基座和原始上游权重使用固定版本下载。GPU 训练细节和启动顺序见[续训说明](outputs/kev_next/README.md)。
+
+### 恢复权重与推理
+
+使用 Python 3.12 和支持 BF16 的 CUDA 环境。原始实验使用 PyTorch 2.11.0+cu128，主要包版本记录在 [GPU 环境清单](requirements-gpu.txt)。如已有对应的 PyTorch 环境，可安装其余依赖并使用仓库内的下载脚本。
+
+```bash
+python -m pip install -r requirements-gpu.txt
+python -B outputs/kev_pilot/fetch.py
+python download_weights.py --preset main
+python download_weights.py --preset main --verify-only
+python outputs/kev_next/export/main/judge.py --input outputs/kev_next/export/main/example.jsonl --output scored.jsonl
+```
+
+第一条下载命令会从上游取回发布版 Kev 和 Qwen3.5-0.8B-Base，并按本地清单校验。已有基座时，可跳过 `fetch.py`，向 `judge.py` 传入 `--base /path/to/Qwen3.5-0.8B-Base`。输出文件名需尚不存在。
+
+| 目标 | 恢复命令 | 目录 |
+|---|---|---|
+| 常规 E3_10 | `python download_weights.py --preset main` | [main](outputs/kev_next/export/main/) |
+| 中间阈值、严格档、补充实验 | `--preset mid`、`--preset tight`、`--preset E8` | [kev_next/export](outputs/kev_next/export/) |
+| 第二轮 KEV | `--preset v2` | [kev_v2/run/epoch1](outputs/kev_v2/run/epoch1/) |
+| 单模型损失消融 | `--preset solo`、`solo-tight`、`solo-head`、`solo-head-tight` | [kev_solo/export](outputs/kev_solo/export/) |
+| 全部 122 个权重文件路径 | `python download_weights.py --all` | 各轮原始路径 |
+
+同一文件在训练和导出目录可能重复出现。37 个发布包按内容去重，下载约 900 MB。手动下载后可加 `--from-dir /path/to/packages` 离线恢复。脚本只在校验通过后使用文件，遇到不匹配的已有权重时会停止。仅复算已保存的评分无需下载权重。
+
+### 查看与复现实验
+
+- 用 [1,054 对明细](outputs/kev_acceptance_audit_20261228/全部1054对判定及归类.csv) 核对单个预测。文件中列出参考活动、候选、两次复核、每种方法的接受决定和 TP、FP、FN、TN 归类。
+- 用 [训练配置与损失设计](outputs/kev_next/README.md) 重建单模型实验。每轮使用相应目录中的脚本与输入，建议在工作副本中执行，并避免并发启动多个显存作业。
+- 查询 715 篇具体样本时，请在本地打开 [逐篇复核页面](outputs/raw_generalization_20261228/逐篇复核.html)。原始投票和计分记录都可通过候选键关联。

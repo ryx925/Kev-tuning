@@ -1,0 +1,11 @@
+# Python 3.12.3 / Linux. Install the CUDA build of PyTorch appropriate to the GPU first.
+# Original training used torch 2.11.0+cu128. This file covers the single KEV model.
+torch==2.11.0
+accelerate==1.15.0
+numpy==2.5.5
+peft==0.21.0
+pydantic==2.14.4
+safetensors==0.8.0
+scipy==1.18.1
+tokenizers==0.23.3
+transformers==5.17.0
