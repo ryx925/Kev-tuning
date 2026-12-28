@@ -1,0 +1,7 @@
+{
+ "runs/E8/full80.json": "09cbebb6348faa3d81d41a9044e7d84efe175c0496ef25b501a5dc68d2f00bc6",
+ "runs/E8_repeat/full80.json": "2c7088763d4ef480f00a22fcea78bf56f63a233f9abbdc83c20368373c4c951e",
+ "runs/E8/epoch80/adapter_config.json": "f2d00fed44835c1f099e99cfe3f1145bfce26b2c9da673ed9d75c28b8d6fbc7f",
+ "runs/E8/epoch80/adapter_model.safetensors": "fea2080ff8712a5eac1f36b1ab4236b78f7181103baaac803b97eda9ef7c7a4c",
+ "runs/E8/epoch80/head.pt": "e757809b796e23871b7477b78066595731012643868e8dcb935b344b24760cc3"
+}

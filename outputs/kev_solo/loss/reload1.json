@@ -1,0 +1,9 @@
+{
+ "epoch": 1,
+ "n": 1265,
+ "dev_max_drift": 0.0,
+ "seconds": 49.63359850109555,
+ "sha": "595910131d22514aa3dcf5b83013b1a6f73b4e1954500e023adc4f2b71ed05c2",
+ "adapter": "a5fdd51a57cd3f78cb82e5e5859fa2bb7e0c79f0bdb7ea06b4048c63fc0b6d70",
+ "head": "c26647ddf923683343afe1b071a3f1955c2087c89ff55918c649218ffb2e8e89"
+}

@@ -1,0 +1,161 @@
+0|role_reversal|ordered someone outside to go up to the belfry|took orders from someone outside to go up to the belfry|The prior rose|to the belfry
+1|role_reversal|dispatched this epistle to the East by an envoy|received this epistle from the East by an envoy|Bar Hhasdai|by an envoy
+2|wrong_object|quietly gave directions to his two companions|gave instructions in a low voice to the two men who had followed him|When Renzo|two companions.
+3|reported_as_fact|gave an account of the battle of Novi|fought in the battle of Novi|Thus did Bellarion|battle of Novi
+4|role_reversal|learned to ride and look after horses|taught horsemanship and the management of horses|Bellarion's mind.|management of horses.
+5|unsupported_detail|went down to greet his visitor formally|received his visitor with all ceremony upstairs|Mr. Hammond at once|conducted upstairs.
+6|completion|wrote to request supply ships|was sent ships with provisions and stores|Pisani has|out to him.
+7|role_reversal|taught him the prices of the different goods|was instructed by Francis in the prices of the goods|pleasant one to Francis.|description of goods,
+8|wrong_object|accepted all the credit for the condition of his men|accepted praise on Francis's behalf|warmly complimented|bringing it about.
+9|role_reversal|sent a gondola to fetch Francis|sent Francis to fetch his gondola|Immediately after|for Francis.
+10|completion|working on an account at the table|finished the account at his table|The foreman sat|with an account,
+11|role_reversal|surrendered to the archers|accepted the archers' surrender|I gave myself up to the archers|archers,
+12|unsupported_detail|eating pistachios and drinking sherbet through a rice straw|eating pistachios and sipping sherbet through silver straws|Loredan and Mocenigo|from Murano.
+13|omission|did a little work while listening to Nella chatter|listened to Nella's prattle|went to her own room|answered her.
+14|role_reversal|called out and clapped to summon her maid|answered her serving-woman's call and clapping|She called|entered from the outer room
+15|merge|pulled a candle out of its holder|plucked one of the candles from its socket and lit it down the church|I plucked|burning tapers
+17|unsupported_detail|ate dinner with us in Pesaro|dined with us at the Church of San Domenico|pointed straight and firmly at Ramiro|Church of San Domenico
+18|merge|wrote love songs at night|tended his mother's land by day and wrote of his love at night|the penning of those love-songs|consuming me,
+19|wrong_object|entertained them with jokes from Boccacci and Sacchetti|wrote drolleries for Boccacci and Sacchetti|I spent the night|Boccacci and Sacchetti
+20|unsupported_detail|looked through the door into a lavishly furnished room|peered in and saw the occupants leaving the chamber|Stepping noiselessly|its occupants.
+21|wrong_object|din'd quietly with the abbe at the Silver Eel|dined quietly with Lippi|but St. Armande|Lippi was an old soldier
+22|wrong_object|talked about the narrator and the day's events|discussed the day's events with the narrator|found to my annoyance|events of the day.
+23|omission|folded the tari and sealed the parcel|sealed up the packet|I carefully|the packet.
+24|completion|ran up and asked whether to prepare a horse|ran forward and made a horse ready|My lackey|I declined.
+25|role_reversal|seriously injured a man in a fight|was grievously wounded in a fight with a man|explanation from Jacopo|disparagingly of me
+26|role_reversal|asked Falcone for a demonstration of Marozzo's art with real weapons|offered to show Falcone Marozzo's art with real weapons|I asked Falcone|real weapons.
+27|role_reversal|assisted the narrator in changing clothes|were helped into fresh garments by the narrator|A couple of pages|that awaited me
+28|reported_as_fact|sent a message that she was unwell and would stay in her room|stayed in her chamber because she was ill|To my relief|her chamber;
+29|completion|spent a month trying to rouse the Pallavicini to resist|roused the Pallavicini to resistance after a month|from Cortemaggiore|spirit of resistance,
+30|completion|prayed for a sign of grace|received the sign of grace I had prayed for|I prayed|sign of grace,
+31|wrong_object|prayed for guidance about a decision concerning her child|prayed for light and guidance for Fra Gervasio|I did not again see my mother|concerning me.
+32|unsupported_detail|prayed before dawn|said their prayers at daylight|settlement of Puritans|before daylight,
+33|wrong_action|made merry around the Maypole|put up the Maypole|leave we the priest|Maypole,
+34|role_reversal|recruited followers from that giddy tribe|joined the giddy tribe as followers|They gathered|giddy tribe
+35|wrong_object|struck at the Maypole with his sword|assaulted the priest of Merry Mount with his sword|And with his keen sword|Maypole.
+36|wrong_action|stood holding hands around the Maypole|raised the Maypole hand in hand|the wild throng|Maypole?
+38|wrong_object|cleared the wilted flowers away from the shrine in the rock|removed the picture of the Madonna and Child from the shrine|she proceeded to|Madonna and Child
+39|wrong_object|bent down and kissed her forehead|kissed her on the lips|he stooped down|between the eyes.
+40|wrong_object|painted a picture of the Virgin's death|painted the death of the monk|There is one little picture|of our dear Lady;
+41|unsupported_detail|made the sign of the cross and silently prayed against demons|crossed herself and recited a prayer aloud|as the lady passed them|in desolate places.
+42|negation|prayed for the strength not to look after Agnes|prayed for the grace to look after Agnes|Agnes departed|and he did not
+43|wrong_action|sat reflecting before Fra Angelico's Crucifixion|sat painting a picture of the Crucifixion|They found him|by Fra Angelico,
+44|unsupported_detail|bent down and picked up an amethyst locket|picked up a heart-shaped locket from a table|her eye was attracted|a golden arrow.
+45|completion|started writing a report to the Signori of Florence|sent his report to the Magnificent Signori of Florence|Messer Niccolò mended|Duke of Valentinois,
+46|wrong_action|spoke about the purest oil to use in painting|used the purest oil for painting the panel|Then the panel|oil for painting.
+47|omission|turned over and went to sleep|rolled to his other side|then all vanished|side and slept.
+48|role_reversal|called to Astro from the studio for a light|answered Astro's call from the studio|presently he called|Bring me a light!
+49|completion|worked out details of the ceremony|carried out the ceremonial as planned|the order of the procession|festival of the Golden Age
+50|completion|taunted a man by offering him a pig's head|gave the man a pig's head|Children were spinning|pig's head;
+51|merge|insisted the fresco be finished by a deadline|pressed for completion of the fresco and accused the painter of misusing public money|Soderini had harassed|public money
+53|wrong_object|worked with Pinturicchio in Siena's library|worked with Leonardo in the library at Siena|he at present imitated|and also Leonardo;
+54|unsupported_detail|visited Casa Salvi six times|was at Casa Salvi for half a dozen days|I have written nothing|to Casa Salvi.
+55|wrong_object|described her friendship with Camerino as scandalous|called her marriage to Camerino a scandal|She asked me|a scandal,
+56|role_reversal|asked about my health and my occupations|answered my questions about her health and occupations|she made me sit|occupations.
+57|reported_as_fact|asked how I liked my visit to Casa Salvi|told me he enjoyed his visit to Casa Salvi|as if to avoid|the _padrona_.
+58|negation|listened for our conversation|was looking at the Andrea del Sarto instead of listening to us|in front of the Andrea|we might say.
+59|completion|requested permission to visit her|obtained permission to come and see her|I begged him|come and see her.
+60|wrong_object|gave me a letter addressed to Madame de Salvi|gave me a letter from Madame de Salvi|But the friend|Madame de Salvi died
+61|reported_as_fact|asked if I had really been so happy|said I had been especially happy|And then he|especially happy.
+62|unsupported_detail|wrote the last entry late at night|wrote that last entry at Casa Salsi|I wrote|back from Casa Salsi.
+63|completion|kept trying to restore the old relationship and see through her father's mask|resumed the old relations and penetrated the mask|His daughter|put on.
+64|completion|gave his customary lecture to a packed class this morning|prepared his usual brilliant lecture for a crowded class|This morning he was|crowded class.
+65|role_reversal|stepped forward to offer him help|stepped forward and asked him to assist me|he had reached my door|assist him.
+66|merge|took a zoology manual off the shelf|took a manual of Zoology from the shelves and read the entry for Langur|Bennett had taken|he read,
+67|reported_as_fact|suggested that the old gentleman had been putting two and two together|put two and two together as we walked towards the hotel|animated and even excited conversation.|walked hotelwards.
+68|omission|filled his pipe again and sat back down|resumed his seat|Surely, Holmes|taking no notice of my comment.
+69|reported_as_fact|said he would consult Holmes|consulted Mr. Holmes|When I found Mr. Bennett|Mr. Holmes, can you do nothing for my poor father?
+70|wrong_action|started teasing the hound|began to train the hound|The Professor squatted|dog's face,
+71|wrong_object|opened and sorted his employer's mail|opened and sorted his own letters|As his secretary|subdivided his letters.
+72|role_reversal|wrote cheerful letters to her husband|received joyous letters from her husband|met Beatrice's eyes|letters to her husband,
+73|role_reversal|was shown around the arsenal|conducted the royal visitors over the arsenal|Like all royal visitors|the arsenal,
+74|unsupported_detail|sat on the left wing|took our seat by the Lord of the Company|We took|Company.
+75|unsupported_detail|visited St Lucia’s shrine|visited the shrine of St. Lucia the next morning|We also|To-morrow morning
+76|merge|wrote the previously quoted letter from Belriguardo on the 25th|wrote the letter and sent a second note on the 26th|On the evening|a second note
+77|role_reversal|offered to follow the Doge's orders as a daughter|received an offer from the Doge to obey my commands|following the instructions|commands.
+78|role_reversal|was welcomed by a delegation of patricians|received a deputation of patricians|on the southern point|of patricians,
+79|role_reversal|pointed out the city's main palaces to us|was shown the chief palaces of the city by us|took great pleasure|noble city,
+80|wrong_action|heard mass in her own rooms|sang mass in her own rooms|This morning,|Messer Cordier sang,
+81|role_reversal|received four florins for prints|paid 4 florins for prints|I have given 4 florins|for prints;
+82|unsupported_detail|breakfasted at Stisterseel on Monday|breakfasting at Gangelt on Monday|we traveled early|called Stisterseel,
+83|wrong_object|settled the bill with my host for ten gold crowns|paid Jobst Planckfelt 10 gold crowns for the Indian nuts|On the eve|six Indian nuts,
+84|omission|spent ten pfennigs on wine and crabs|paid 10 pf. for wine|also I paid|wine and crabs.
+85|role_reversal|gave the narrator a loaf of sugar|got a sugar loaf from me|Lazarus of Ravensburg|1 stiver.
+86|unsupported_detail|gave the narrator a piece of white coral|gave me two branches of white coral|Jobst Plankfelt|white coral;
+87|wrong_object|paid two stivers for sweeping brushes|given 2 stivers for a shield|a shield and a child's head|sweeping brushes.
+88|wrong_object|gave me an Indian nut won at play|gave me a sprouting bulb|Master Hugo|a sprouting bulb.
+89|omission|gave the narrator twenty florins and tipped Susanna one|gave me twenty florins in return|Lorenz Sterk|for a tip.
+90|omission|had a drink and went to bed|went to bed as on the previous night|We both drank|well contented.
+91|negation|gave me an extra portion, including the food he thought the rats had touched|gave me more than usual but withheld the parts he thought the rats had touched|for he gave|rats had touched,
+92|unsupported_detail|ate well that day without enjoying it|ate well on that day and enjoyed the meal|We ate well|no pleasure in it,
+93|role_reversal|taught the narrator about life|was guided by me in the ways of life|being blind himself|ways of life.
+94|wrong_object|put a donkey, four jars and a whip in my care|gave me charge of a donkey, a jar, and four whips|one of the chaplains|and a whip.
+95|completion|prayed to the Lord for a miracle|worked a miracle in answer to prayer|So I pray|in this way.
+97|negation|sold thousands of indulgences without preaching|sold thousands of Indulgences after preaching a sermon|In ten or twelve|sermon.
+99|negation|told him I wouldn't run away|told him I was willing to run away|if I were willing|wait God's time,
+100|role_reversal|asked him if he thought I would be allowed to read the Bible|asked the Indians if they would let him read the Bible|if I would have a Bible|He answered, yes.
+#101|merge|sent out again to the Indians with the governor|sent out to the Indians and brought back my sister and goodwife Kettle|The week following|goodwife Kettle.
+102|unsupported_detail|brought one Englishman with them|brought two English captains along with them|For they said|along with them:
+103|wrong_object|asked the man for some horse liver|asked him to give me the whole basket of horse liver|There came an Indian|give me a piece.
+104|negation|told them I didn't know where to go|told them where to go|I told them, I could|where to go,
+105|role_reversal|asked for a little of the water they were boiling in|offered him a little of my broth|I asked him|boiling in;
+106|unsupported_detail|carried the narrator's wounded child on horseback|carried my wounded babe on foot|One of the Indians|I went on foot
+107|reported_as_fact|boasted about their victories over the English|destroyed a captain and his company in two hours|cruelty to the English|and his company
+108|wrong_action|slipped across in the evenings to watch his little son sing and dance|slipped over to sing and dance for his four-year-old son|in the evenings the lawyer|bastard son.
+109|role_reversal|brought a letter to a brass smith for help reading it|decoded the letter for a nearby brass smith|The girl understood|brass smith.
+110|wrong_action|memorized their lines by listening to a reading|learned their lines by reading the published text themselves|The illiterate actors|published text.
+111|completion|cursed, writhed and asked to go to Dianora's house|swore and writhed and was taken to Dianora's house|When the exorcist|house,
+112|reported_as_fact|described the verbatim recording of the speeches as miraculous|recorded Savonarola's speeches word for word|record entire speeches|a miracle.
+113|merge|said that girls and boys pleased him equally|professed equal pleasure with girls and boys and sent joking condolences|one Florentine father|joking condolences.
+115|role_reversal|observed marvellous tricks performed by the mountebanks|held a viper in his hand to entertain the Mountebanks|I have observed|viper in his hand
+116|unsupported_detail|celebrated Corpus Christi with lavish processions in Viterbo|celebrated Corpus Christi with sumptuous processions in Rome|in 1462,|processions.
+117|completion|suggested jumping the claim if I agreed|jumped the claim with my consent|Rufe proposed|no objection.
+118|role_reversal|gave the narrator a tour of his premises|was shown through my premises|a San Francisco wine merchant|his premises.
+119|negation|refused to bring us hay till they had supped|agreed to bring us hay before supper|As for hay|have supped.
+120|merge|was the first one up|rose before everyone else and lit the stove|I rose|to boil,
+121|unsupported_detail|looked down at Silverado from Mount Saint Helena|looked up at Mount Saint Helena from Silverado|I climbed still higher|in which it lay.
+123|negation|demanded more money and refused to come even after getting it|backed out for more money and agreed to come when that demand was satisfied|he first backed|point-blank.
+124|unsupported_detail|ate lunch from the basket in a sort of portico|lunched from the basket on the grassy trail|crossing the valley|in a kind of portico,
+125|completion|stopped work and started getting dinner ready|knocked off work and finished dinner|until we knocked|to get dinner.
+126|wrong_object|beat the water with my paddle|flailed at the Cigarette with my paddle|made me flail|greatly amused
+127|unsupported_detail|launched at Vadencourt across from the mill|launched from the mill opposite a little lawn|at Vadencourt|opposite a mill,
+128|wrong_object|lit a lamp so she could see her guests|lit the stove to see her new guests|ventilators of the stove.|her new guests;
+129|role_reversal|stood watching us with the other children|was watched by us from a little distance|A group of children|we stayed.
+130|wrong_object|said my master was a decent fellow with an absurd voyage in mind|said my master was an absurd fellow with a good voyage in mind|my master’s character|on the head.
+131|omission|ate flat cake, unripe pears and cold potatoes before supper|ate cold potatoes before supper|He was no sooner|cold potatoes
+133|wrong_action|read the place names on the sheet|wrote down the names of towns or villages|We stared at the sheet|again at once.
+134|role_reversal|encountered or passed a long line of boats|was overtaken by a long string of boats|Every now and then|great green tillers
+135|unsupported_detail|had supper with fashionable locals on my first evening|supped with a circle of English ladies|The first evening|they resemble them in manners,
+136|unsupported_detail|had dinner with others at the mayor's house|dined with the mayor's family at a rich merchant's house|Having dined|merchant's houses
+137|negation|went without my little girl|took my little girl along with me|not intending|behind me.
+138|merge|started cursing the postillion for taking the wrong road|swore at the postillion and woke the other two companions|one of my companions|off sleep.
+139|wrong_action|looked at the women's clothes while waiting for our horses|tried on the women's clothes while waiting for our horses|Waiting for our horses|dress of the women,
+140|role_reversal|invited Lavater to visit him two years ago|was invited to visit Lavater two years ago|I suppose that Lavater|two years ago
+141|completion|offered us a dollar back|returned a dollar to us|When we were ready|one of the boats of the place,
+142|merge|paid a visit to the public library|visited the public library and museum|I have likewise|the palace of Rosembourg.
+143|role_reversal|went to great lengths to make her guest comfortable for the night|was made comfortable for the night by the stranger|I found an excellent inn|comfort for the night.
+144|wrong_object|said devilry explained it|asked what the fellow meant by that|the devil did the fellow|secretary in black.
+145|role_reversal|knelt and offered the Lady cheese and black bread|knelt and accepted cheese and black bread from the Lady|Then Luca|take the victual.
+146|omission|sang, joked, courted and spent money at supper|sang and joked at the supper party|The supper party|spent money,
+147|wrong_action|asked quietly about the crying outside|cried out for Grifone to come inside|a stoat in a trap.|said Grifone.
+148|reported_as_fact|asked her lord if this was tolerable|assured her lord the insult was tolerable|he replied to Molly.|incensed at last.
+149|wrong_action|stayed on the bridge keeping watch|crossed the bridge without stopping|Baldassare was|his knotty hands,
+150|wrong_object|saw him cringe like a footboy before the duke|saw the duke cringing like a footboy before Passavente|Of Passavente|case of a duke;
+151|role_reversal|showed her how to hide in a man's hooded cloak|was shown by her how to muffle himself in the hood of a man’s cloak|He got up|man's cloak.
+152|unsupported_detail|sat meditating in an ebony chair with his chin in his hand|sat meditating in his ebony chair with his hands behind his back|They found the prior|was Fra Corinto the pittanciar,
+154|negation|said he was sure there was no Mrs. Grundy in the district unless she used two names|said he was certain a Mrs. Grundy lived in the district|there was a man up here|two names!
+155|reported_as_fact|advised the narrator to use the wagon road into South Park|took the wagon road into South Park with me|The teamster said|determined not to do.
+156|role_reversal|explained to the landlord how my plans had fallen through|heard from the landlord how his plans had faded|The landlord is|how my plans had faded,
+157|unsupported_detail|gathered them all on the far side in an hour and a half|gathered them all on the other side in half an hour|one specially vicious cow|the other side.
+158|reported_as_fact|said he planned to do all the dirty work|did all the dirty work after breakfast|The first day after|lay them aside.
+159|unsupported_detail|drove about twenty miles after losing his way|drove another twenty miles after finding the old trail|he became more melancholy|an old trail
+160|wrong_object|rode sixty miles in record time to fetch the doctor|rode sixty miles in the shortest time ever made to fetch a saddle|idle men and horses|mending a saddle,
+161|completion|had received an offer of $150 for Birdie|sold Birdie for 150 dollars|They admired Birdie|150 dollars for her.
+162|unsupported_detail|completed the regular course at Hampton in June 1875|finished the regular course of study at Hampton in June 1876|It was June|study at Hampton.
+163|omission|made a short speech before reading a lengthy paper|read a rather long paper|some man who seemed|long paper
+164|omission|visited people at home, at church, at Sunday school and at work|visited the people in their homes|These meetings have given|places of work,
+165|role_reversal|named the orphan boy James B. Washington|was given the name James B. Washington|an orphan boy,|James B. Washington.
+166|role_reversal|thank'd the captain of the vessel for his kindness|was thanked by the captain for my kindness|When I had saved|for his kindness,
+167|unsupported_detail|stood in line just behind the President and the Board of Overseers|were placed in line immediately in front of the President|We were placed|Board of Overseers,
+168|unsupported_detail|spent half of each day at an industry|worked all day at some industry|each one of the students|some industry,
+169|reported_as_fact|told some Americans about our plan to see a painting at the Luxembourg Palace|viewed a painting at the Luxembourg Palace with some Americans|When we told|a painting by an American

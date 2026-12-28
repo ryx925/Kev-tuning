@@ -1,0 +1,206 @@
+{
+  "overall": {
+    "dimension": "overall",
+    "group": "all",
+    "n": 200,
+    "person_f1": 0.430467397576457,
+    "activity_f1": 0.1598051157125457,
+    "travel_f1": 0.029581993569131833,
+    "time_f1": 0.22053231939163498,
+    "chain_order_f1": 0.24153498871331827,
+    "overall_f1": 0.19958658704639412,
+    "content_f1": 0.22668272447477586,
+    "edge_only_f1": 0.03562753036437247,
+    "travel_mode_f1": 0.00625,
+    "travel_duration_f1": 0.0,
+    "travel_info_f1": 0.0060790273556231,
+    "activity_name_f1": 0.14690721649484537,
+    "edge_unscoped_f1": 0.03724696356275304,
+    "activity_name_unscoped_f1": 0.17268041237113402,
+    "overall_low": 0.17946510671766355,
+    "overall_high": 0.21978082431016416,
+    "word_count": 69362,
+    "json_valid": 194,
+    "exact_match": 7,
+    "hit_token_limit": 0,
+    "new_tokens": 71035,
+    "gold_empty": 12,
+    "empty_correct": 7,
+    "empty_false_positive": 5,
+    "empty_invalid": 0,
+    "nonempty_missed": 45,
+    "nonempty_invalid": 6,
+    "graph_issue": 2,
+    "noncanonical_chains": 0,
+    "duplicate_ids": 0,
+    "invalid_edge_references": 3,
+    "adjacency_errors": 4,
+    "reversed_identical_names": 0,
+    "aliases": 14,
+    "ref_chains": 571,
+    "ref_nodes": 1223,
+    "ref_edges": 652,
+    "pred_chains": 525,
+    "pred_nodes": 1105,
+    "pred_edges": 583,
+    "valid_rate": 0.97,
+    "invalid": 6,
+    "parse_errors": 4,
+    "schema_errors": 2,
+    "empty_false_positive_rate": 0.4166666666666667,
+    "empty_failure_rate": 0.4166666666666667,
+    "nonempty_miss_rate": 0.2712765957446808,
+    "mean_new_tokens": 355.175
+  },
+  "metrics": {
+    "person": {
+      "tp": 373,
+      "predicted": 846,
+      "gold": 887,
+      "precision": 0.44089834515366433,
+      "recall": 0.4205186020293123,
+      "f1": 0.430467397576457
+    },
+    "activity": {
+      "tp": 328,
+      "predicted": 1935,
+      "gold": 2170,
+      "precision": 0.16950904392764857,
+      "recall": 0.15115207373271888,
+      "f1": 0.1598051157125457
+    },
+    "travel": {
+      "tp": 23,
+      "predicted": 764,
+      "gold": 791,
+      "precision": 0.030104712041884817,
+      "recall": 0.029077117572692796,
+      "f1": 0.029581993569131833
+    },
+    "time": {
+      "tp": 145,
+      "predicted": 530,
+      "gold": 785,
+      "precision": 0.27358490566037735,
+      "recall": 0.18471337579617833,
+      "f1": 0.22053231939163498
+    },
+    "chain_order": {
+      "tp": 963,
+      "predicted": 3711,
+      "gold": 4263,
+      "precision": 0.25949878738884397,
+      "recall": 0.2258972554539057,
+      "f1": 0.24153498871331827
+    },
+    "overall": {
+      "tp": 869,
+      "predicted": 4075,
+      "gold": 4633,
+      "precision": 0.2132515337423313,
+      "recall": 0.1875674508957479,
+      "f1": 0.19958658704639412
+    },
+    "content": {
+      "tp": 847,
+      "predicted": 3492,
+      "gold": 3981,
+      "precision": 0.24255441008018327,
+      "recall": 0.2127606129113288,
+      "f1": 0.22668272447477586
+    },
+    "edge_only": {
+      "tp": 22,
+      "predicted": 583,
+      "gold": 652,
+      "precision": 0.03773584905660377,
+      "recall": 0.03374233128834356,
+      "f1": 0.03562753036437247
+    },
+    "travel_mode": {
+      "tp": 1,
+      "predicted": 181,
+      "gold": 139,
+      "precision": 0.0055248618784530384,
+      "recall": 0.007194244604316547,
+      "f1": 0.00625
+    },
+    "travel_duration": {
+      "tp": 0,
+      "predicted": 6,
+      "gold": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "travel_info": {
+      "tp": 1,
+      "predicted": 187,
+      "gold": 142,
+      "precision": 0.0053475935828877,
+      "recall": 0.007042253521126761,
+      "f1": 0.0060790273556231
+    },
+    "activity_name": {
+      "tp": 171,
+      "predicted": 1105,
+      "gold": 1223,
+      "precision": 0.15475113122171946,
+      "recall": 0.13982011447260834,
+      "f1": 0.14690721649484537
+    },
+    "edge_unscoped": {
+      "tp": 23,
+      "predicted": 583,
+      "gold": 652,
+      "precision": 0.03945111492281304,
+      "recall": 0.0352760736196319,
+      "f1": 0.03724696356275304
+    },
+    "activity_name_unscoped": {
+      "tp": 201,
+      "predicted": 1105,
+      "gold": 1223,
+      "precision": 0.18190045248868777,
+      "recall": 0.1643499591169256,
+      "f1": 0.17268041237113402
+    }
+  },
+  "annotation_status": "model preannotations, partially reviewed; not human gold",
+  "aggregation": "Micro F1 from summed fact counts. Snapshot counts invalid outputs as empty for metrics.",
+  "uncertainty": {
+    "method": "Passage percentile bootstrap within each group",
+    "replicates": 5000,
+    "seed": 20261227,
+    "level": 0.95,
+    "zero_denominator": "snapshot F1=0",
+    "caveat": "No CI without reference support. Does not estimate source or seed variation."
+  },
+  "group_rules": {
+    "text_length": "short <= 311 words, long >= 312 (median 311.5)",
+    "long_chain": "5plus if any reference chain has at least five nodes",
+    "empty": "Reference has zero chains. Invalid outputs counted separately from valid empty."
+  },
+  "diagnostics": {
+    "empty_false_positive_rate": "valid nonempty / all empty references",
+    "empty_failure_rate": "valid nonempty or invalid / all empty references",
+    "nonempty_miss_rate": "valid empty or invalid / all nonempty references",
+    "graph_issue": "Samples with structural flags excluding alias matches",
+    "invalid_ids": [
+      "X0184",
+      "X0201",
+      "X0281",
+      "X0336",
+      "X0378",
+      "X0383"
+    ],
+    "hit_limit_ids": [],
+    "empty_false_positive_ids": [
+      "X0102",
+      "X0169",
+      "X0289",
+      "X0494",
+      "X0558"
+    ]
+  }
+}

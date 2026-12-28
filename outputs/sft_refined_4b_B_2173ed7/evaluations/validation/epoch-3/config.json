@@ -1,0 +1,28 @@
+{
+  "model": "/home/administrator/projects/RL-test/models/Qwen3-4B",
+  "seed": 42,
+  "modes": {
+    "temperature_0.7": 0.7
+  },
+  "max_new_tokens": 4608,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repetition_penalty": 1.0,
+  "enable_thinking": false,
+  "dataset_sha256": "1587f5f16dec4685957f6c664c58cdf669c6794d7e05acdc512abfd5c9d0a2b0",
+  "index_sha256": "40dbf1e03480306d8000af0aca3c712d328b69003b09e0647a29cac5c52fb376",
+  "system_prompt_sha256": "f00a461eb22d308badd8de34a555384e3446c07c9e854032a5def894f2a70847",
+  "user_prompt_sha256": "706c625424e6bd31375d4663d266130f4b8ffa52637b291209684f8db3258926",
+  "model_sha256": "9d76380658964726b0ebbfd59e23fd141cee771d9a116197b9ea4caaa737b616",
+  "scoring_version": 3,
+  "require_local_edges": true,
+  "edge_policy": "adjacent",
+  "loss_profile": "content",
+  "epoch": 3,
+  "adapter": "/home/administrator/projects/RL-test/sft/run_refined_4b_B_2173ed7/checkpoint-epoch-3",
+  "validation_sha256": "36860d2d230b286b94943e402c704d11af887ba2a7378a22d84010a2c925dc88",
+  "validation_records": 249,
+  "split": "validation",
+  "adapter_sha256": "97efe1800afac25bc3a25f5f25cf17b52af64930cbce71acbe2a9d17bca8f3ea",
+  "adapter_config_sha256": "562537fbd5eab4db94bedf813907772fd334d9f340dbeead4e703e0ca3d5a51d"
+}

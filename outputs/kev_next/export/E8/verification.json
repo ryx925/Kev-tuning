@@ -1,0 +1,10 @@
+{
+ "samples": 1265,
+ "dev": 211,
+ "held": 1054,
+ "maxdiff": 0.0,
+ "mismatches": 0,
+ "verified_from": "cli_E8.jsonl",
+ "adapter": "fea2080ff8712a5eac1f36b1ab4236b78f7181103baaac803b97eda9ef7c7a4c",
+ "script_sha256": "c1d847637c2c0714c3b22fd68ad1922d715c9483d5e34ed2b41c1af690c04bc0"
+}

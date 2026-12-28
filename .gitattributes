@@ -1,0 +1,8 @@
+* -text
+*.safetensors binary
+*.pt binary
+*.xlsx binary
+*.pdf binary
+*.html linguist-generated=true
+*.json linguist-generated=true
+**/resources/* linguist-vendored=true

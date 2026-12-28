@@ -1,0 +1,62 @@
+{
+ "loss_and_gradient": true,
+ "batches_tested": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "largest_negative_gradient": true,
+ "weights": {
+  "loss1": {
+   "updated_tensors": {
+    "bottom12": 186,
+    "top12": 186
+   },
+   "unchanged_tensors": {},
+   "changed_lora_params": 10822656
+  },
+  "loss2": {
+   "updated_tensors": {
+    "bottom12": 186,
+    "top12": 186
+   },
+   "unchanged_tensors": {},
+   "changed_lora_params": 10822656
+  },
+  "hard1": {
+   "updated_tensors": {
+    "bottom12": 186,
+    "top12": 186
+   },
+   "unchanged_tensors": {},
+   "changed_lora_params": 10822656
+  },
+  "hard2": {
+   "updated_tensors": {
+    "bottom12": 186,
+    "top12": 186
+   },
+   "unchanged_tensors": {},
+   "changed_lora_params": 10822656
+  },
+  "layers1": {
+   "updated_tensors": {
+    "top12": 186
+   },
+   "unchanged_tensors": {
+    "bottom12": 186
+   },
+   "changed_lora_params": 5411328
+  },
+  "layers2": {
+   "updated_tensors": {
+    "top12": 186
+   },
+   "unchanged_tensors": {
+    "bottom12": 186
+   },
+   "changed_lora_params": 5411328
+  }
+ }
+}

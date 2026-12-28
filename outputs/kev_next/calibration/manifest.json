@@ -1,0 +1,8 @@
+{
+ "calibration/cut.json": "5cc1e234cc0c53b71836048721a4d6891f3acc6d7b2aeb7ce81322a504bad29a",
+ "calibration/E0.json": "395b21af1bc4210f4b18203dd505b1c07f3bc59dd4b9c1ac1948535ed74b5c0a",
+ "calibration/E3_10.json": "052386bfe238e7408086ac963364f39c5a7d6bacf04905046c3c28b334abcc6c",
+ "calibrate.py": "325dfea3ace4877c10a44f637eb13f6f33ebccd7d4baf43a611c4aab19a5a541",
+ "locked.json": "c94862369f7807a125f9bbb67b68ed569e851a9aac13cd04e787f4ee1b8f4183",
+ "sftdata/consensus.csv": "e849207db0ff735c83aec1927d1abeecd6c2b26eab5780e23de4f2bea35807ec"
+}

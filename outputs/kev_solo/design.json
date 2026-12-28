@@ -1,0 +1,31 @@
+{
+ "task": "Kev-only, one forward decision. No external LMs, auxiliary features, distillation, or ensembling. Historical tests and public benchmarks were seen in prior rounds. Use the same original validation only to choose models.",
+ "runs": {
+  "loss": {
+   "epochs": 2,
+   "seed": 1228,
+   "lr": 0.000012,
+   "loss": "tail",
+   "data": "../kev_v2/v2_train.jsonl",
+   "schedule": "flat"
+  },
+  "hard": {
+   "epochs": 2,
+   "seed": 1228,
+   "lr": 0.000012,
+   "loss": "tail",
+   "data": "expanded.jsonl",
+   "schedule": "flat"
+  },
+  "layers": {
+   "epochs": 2,
+   "seed": 1228,
+   "lr": 0.000012,
+   "loss": "tail",
+   "data": "expanded.jsonl",
+   "schedule": "layerwise"
+  }
+ },
+ "rule": "For each budget 0.10 and 0.05, require FPR and wrong-pair acceptance on dev <= budget. Maximize TP, then minimize FP, X accepted, epoch and then prefer fewer changes. Do not fit thresholds on held-out data. Include matched-budget NLI and previous Kev-alone. Report actual FPR on each split. Goal +10pp Y F1 vs prior frozen single-direction NLI and <=10% observed FPR.",
+ "notes": "Loss comparison uses identical input order and published weights as v2. Expanded train-only generation for a separate ablation. Each variant is a separate checkpoint. Default score is raw logit difference."
+}

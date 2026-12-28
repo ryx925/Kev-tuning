@@ -1,0 +1,103 @@
+{
+  "metadata_fields_in_common_count": {
+    "来源库": 0,
+    "来源代码": 0,
+    "原库标识或篇章": 0,
+    "标题或原文件": 0,
+    "记录或来源入口": 0,
+    "数据集或版本链接": 0,
+    "署名": 0,
+    "整理前正文SHA256": 0,
+    "待标注正文SHA256": 0,
+    "下载文件SHA256": 0
+  },
+  "new_duplicate_normalized_texts": 0,
+  "new_docs_with_shared_12_token_window": 0,
+  "normalization": "NFKC + casefold, then [a-z0-9]+ tokens. Compared every consecutive 12-token window.",
+  "prior_unique_texts": 1677,
+  "prior_id_overlap": 0,
+  "prior_normalized_text_overlap": 0,
+  "new_records_with_12_token_match_in_prior_datasets": 0,
+  "prior_files": {
+    "datasets/activity_chains_20261214/all.jsonl": {
+      "rows": 1677,
+      "sha256": "52f0571aa72aed037ff45e0b40e04c9acd217b401488cd836c513ffdabca74cd"
+    },
+    "datasets/activity_chains_20261214/test.jsonl": {
+      "rows": 261,
+      "sha256": "82f15300c5809d08a2b00b8a0ef314db852cfa4db9c7639b6e3fb32999ab3274"
+    },
+    "datasets/activity_chains_20261214/train.jsonl": {
+      "rows": 1167,
+      "sha256": "ea1ad4c1b42ecc73c6890d1c6ff839e9a5bbb04199d2187f9e5bc12532300e84"
+    },
+    "datasets/activity_chains_20261214/validation.jsonl": {
+      "rows": 249,
+      "sha256": "426fa4bdcda47f9bccaacf06429a5b8cb3d395bae164660c1547418381ce093d"
+    },
+    "datasets/activity_chains_adjacent_20261216/all.jsonl": {
+      "rows": 1677,
+      "sha256": "fa66ce28f9336843a8c2d80d97eca70a629ab8a75832310f348c06ff7288d9fb"
+    },
+    "datasets/activity_chains_adjacent_20261216/test.jsonl": {
+      "rows": 261,
+      "sha256": "d7edbb40221c619e6c52775cc0172b66074bcbeb7a9ae554fdaefd569229c311"
+    },
+    "datasets/activity_chains_adjacent_20261216/train.jsonl": {
+      "rows": 1167,
+      "sha256": "81958eec1a99d2d243129582d8582cf46ebd0ec983439bc7daa805f485d130b9"
+    },
+    "datasets/activity_chains_adjacent_20261216/validation.jsonl": {
+      "rows": 249,
+      "sha256": "78826c9b1154de873b9ef68654409dfc231fc5d64b2a0e74688aae7c1317085d"
+    },
+    "datasets/activity_chains_cot_20261215/train.cot.jsonl": {
+      "rows": 1167,
+      "sha256": "4113bf3137771dd22a5c2952af90dec8c6d93d0e1ef59efcd87efdbc4a97bdaa"
+    },
+    "datasets/activity_chains_cot_20261215/train.messages.jsonl": {
+      "rows": 1167,
+      "sha256": "aaa4233afc307065fe285612d9b5061b93ea0bfbfdc6935aa105b1654c32056b"
+    },
+    "datasets/activity_chains_refined_20261217/all.jsonl": {
+      "rows": 1677,
+      "sha256": "f8d4beacb0c42920568a4207ba31c3c7affce8aeb0645381ee44131c6f41bb62"
+    },
+    "datasets/activity_chains_refined_20261217/test.jsonl": {
+      "rows": 261,
+      "sha256": "2eedef7e9ea524c0efb0aa107c213226baddda1cfdd6b754b7791353eb310c7b"
+    },
+    "datasets/activity_chains_refined_20261217/train.jsonl": {
+      "rows": 1167,
+      "sha256": "1587f5f16dec4685957f6c664c58cdf669c6794d7e05acdc512abfd5c9d0a2b0"
+    },
+    "datasets/activity_chains_refined_20261217/validation.jsonl": {
+      "rows": 249,
+      "sha256": "36860d2d230b286b94943e402c704d11af887ba2a7378a22d84010a2c925dc88"
+    },
+    "grpo_v2/data/all_345.jsonl": {
+      "rows": 345,
+      "sha256": "3a257c13235ef8c6c3781a4e672c0671223a767c000f9f5397642d7f7b50ce14"
+    },
+    "grpo_v2/data/test.jsonl": {
+      "rows": 52,
+      "sha256": "ab48664601d1ddefa02bfd9404704c6e99458d8d3c753b280a305a03446fc958"
+    },
+    "grpo_v2/data/test50.jsonl": {
+      "rows": 50,
+      "sha256": "39390cb34997ccddd2dde2dded9cef0ecf98f13d803eb60c0a7cbc28e4923577"
+    },
+    "grpo_v2/data/train.jsonl": {
+      "rows": 319,
+      "sha256": "e487316b1fb5a3f8603a2d35f686e7c7f7046a2e999b45a68ff1351ddb8d4fa0"
+    },
+    "sft/inputs/test50.jsonl": {
+      "rows": 50,
+      "sha256": "d4fd7cf8f13142d812ab70663a529465a85f0e9f7d2f22fc1113de55da84fd04"
+    },
+    "sft/inputs/train100.jsonl": {
+      "rows": 100,
+      "sha256": "0ddd0c7eeb9ac7ef7938e186f201795d305f6f9070c6e59d03e69c7eeca58fa1"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+ "cfg": {
+  "epochs": 2,
+  "lr": 1.2e-05,
+  "batch": 8,
+  "seed": 1228,
+  "label_smoothing": 0.08,
+  "ranking_weight": 0.15,
+  "margin": 1
+ },
+ "python": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+ "torch": "2.11.0+cu128",
+ "peft": "0.21.0",
+ "transformers": "5.17.0",
+ "gpu": "NVIDIA GeForce RTX 5060 Ti",
+ "train": 674,
+ "filtered": 0,
+ "evaluation": 593,
+ "max_len": 444,
+ "trainable": 11347456,
+ "sha256": {
+  "plan.json": "7c7fa78eea3635f3ef8f19f077d33456e1e6334e0b089e1fea5521b7711eeaac",
+  "v2_train.jsonl": "cf0c5c0f9863282504ce24d2a6b9db3f7c8815f2174b512e69732ed26cd7431f",
+  "v2_eval.jsonl": "2a364fda3e216bf7a915af539823921495f0ae8b07029afbde4c4d90295c2a20",
+  "train_round.py": "3024a4d82b23818bcf9f2ffaa8d42e317bf4d55c4811209009ad50536d94195f",
+  "../kev_pilot/resources/kev/adapter_model.safetensors": "9b908623acb162118575f4e7a94524f9c139c335be4bfb74d6cfceca01e1885a",
+  "../kev_pilot/resources/kev/head.pt": "f400bd12802b2b105ae45d6b03774a158a3db4fccff42413734ddca2e5c920b6"
+ },
+ "epochs": [
+  {
+   "epoch": 1,
+   "updates": 85,
+   "train_sec": 103.50257575104479,
+   "eval_sec": 23.399388279998675,
+   "eval_rate": 25.342542843604352,
+   "peak_mib": 4440.4912109375,
+   "ce": 0.5250627994537354,
+   "loss": 0.6032204914517502
+  },
+  {
+   "epoch": 2,
+   "updates": 85,
+   "train_sec": 100.91213430801872,
+   "eval_sec": 23.335000614984892,
+   "eval_rate": 25.41246986808292,
+   "peak_mib": 4440.4912109375,
+   "ce": 0.30217217855177575,
+   "loss": 0.32142846047524526
+  }
+ ]
+}

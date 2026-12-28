@@ -1,0 +1,16 @@
+{
+  "design": "Training candidates only from 1217 training sources and constructed controls. Freeze 135 validation consensus to choose epoch and operating threshold. No historical test or external label fitting. Evaluate historical 121 nonliteral pairs as a reused diagnostic and the 169 new external candidates by independent two-vote consensus.",
+  "primary": "single forward NLI (pilot) vs Kev1 + unadapted Qwen3-4B symmetric judge at frozen validation thresholds; explicit Kev standalone rerun and Qwen ablations",
+  "goal": "Meaningful improvement: at least +10 percentage points of acceptance F1, lower false rejection, observed false positive rate at most 10%, check against NLI's actual FPR. Paired 95% intervals by source group or external document for differences. Distinguish risk and uncertain effects from point gain.",
+  "training": {
+    "epochs": 2,
+    "lr": 0.000012,
+    "batch": 8,
+    "seed": 1228,
+    "label_smoothing": 0.08,
+    "ranking_weight": 0.15,
+    "margin": 1
+  },
+  "choices": "For each candidate, minimize FN at validation FPR <=10%, then FP, then earlier epoch. Also test conservative validation FPR <=5%. v2 alone and v2 + Qwen mean logit / 3, plus three-model blend averaged after dividing v1 by 3 to temper extreme scores. Each operating point frozen before evaluation. Compare identical bidirectional NLI with min.",
+  "guard": "Predefined conservative fusion gate, require both symmetric Qwen directions above 0.5 and Kev1 first-round score threshold. No test tuning."
+}

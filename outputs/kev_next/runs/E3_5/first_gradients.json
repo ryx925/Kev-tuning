@@ -1,0 +1,12 @@
+{
+ "lm.base_model.model.layers.23.mlp.gate_proj.lora_A.default.weight": 0.0384109802544117,
+ "lm.base_model.model.layers.23.mlp.gate_proj.lora_B.default.weight": 0.07037729769945145,
+ "lm.base_model.model.layers.23.mlp.up_proj.lora_A.default.weight": 0.1194901391863823,
+ "lm.base_model.model.layers.23.mlp.up_proj.lora_B.default.weight": 0.35449835658073425,
+ "lm.base_model.model.layers.23.mlp.down_proj.lora_A.default.weight": 0.2436007708311081,
+ "lm.base_model.model.layers.23.mlp.down_proj.lora_B.default.weight": 0.17434024810791016,
+ "head.q.weight": 0.23102346062660217,
+ "head.q.bias": 0.005982979666441679,
+ "head.k.weight": 0.2530542016029358,
+ "head.k.bias": 0.0
+}

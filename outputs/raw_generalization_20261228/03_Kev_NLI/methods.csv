@@ -1,0 +1,111 @@
+﻿experiment,policy,method,step_or_epoch,score_field,threshold_field,accept_field,threshold,value_origin,score_source
+kev_next,main,nli,0,nli_score,nli_threshold,nli_accept,0.8625534176826477,原逐对明细,"kev_v2/{ext,pub}_nli.json"
+kev_next,main,old,1,old_score,old_threshold,old_accept,1.4375,原逐对明细,kev_v2/run/e1.json + kev_v2/pub_e1.json
+kev_next,main,E0,1,E0_score,E0_threshold,E0_accept,1.3125,原逐对明细,kev_solo/hard/full1.json
+kev_next,main,loss,1,loss_score,loss_threshold,loss_accept,1.28125,原逐对明细,kev_solo/loss/full1.json
+kev_next,main,E1,1,E1_score,E1_threshold,E1_accept,1.453125,原逐对明细,kev_next/E1/full1.json
+kev_next,main,C,8,C_score,C_threshold,C_accept,1.140625,原逐对明细,kev_next/runs/C/full8.json
+kev_next,main,E2,8,E2_score,E2_threshold,E2_accept,1.140625,原逐对明细,kev_next/runs/E2/full8.json
+kev_next,main,E3_5,80,E3_5_score,E3_5_threshold,E3_5_accept,0.609375,原逐对明细,kev_next/runs/E3_5/full80.json
+kev_next,main,E3_10,48,E3_10_score,E3_10_threshold,E3_10_accept,0.8125,原逐对明细,kev_next/runs/E3_10/full48.json
+kev_next,main,E3_20,48,E3_20_score,E3_20_threshold,E3_20_accept,0.828125,原逐对明细,kev_next/runs/E3_20/full48.json
+kev_next,main,E4,8,E4_score,E4_threshold,E4_accept,1.140625,原逐对明细,kev_next/runs/E4/full8.json
+kev_next,main,E5_30,8,E5_30_score,E5_30_threshold,E5_30_accept,1.1875,原逐对明细,kev_next/runs/E5_30/full8.json
+kev_next,main,E5_50,8,E5_50_score,E5_50_threshold,E5_50_accept,1.203125,原逐对明细,kev_next/runs/E5_50/full8.json
+kev_next,main,E5_70,8,E5_70_score,E5_70_threshold,E5_70_accept,1.25,原逐对明细,kev_next/runs/E5_70/full8.json
+kev_next,main,E5_100,8,E5_100_score,E5_100_threshold,E5_100_accept,1.25,原逐对明细,kev_next/runs/E5_100/full8.json
+kev_next,main,E6,8,E6_score,E6_threshold,E6_accept,1.140625,原逐对明细,kev_next/runs/E6/full8.json
+kev_next,main,E7,80,E7_score,E7_threshold,E7_accept,0.484375,原逐对明细,kev_next/runs/E7/full80.json
+kev_next,main,repeat_E3_10,48,repeat_E3_10_score,repeat_E3_10_threshold,repeat_E3_10_accept,0.875,原逐对明细,kev_next/runs/repeat_E3_10/full48.json
+kev_next,main,repeat_E2,8,repeat_E2_score,repeat_E2_threshold,repeat_E2_accept,1.15625,原逐对明细,kev_next/runs/repeat_E2/full8.json
+kev_next,tight,nli,0,nli_tight_score,nli_tight_threshold,nli_tight_accept,0.9523358941078186,原逐对明细,"kev_v2/{ext,pub}_nli.json"
+kev_next,tight,old,2,old_tight_score,old_tight_threshold,old_tight_accept,3.25,原逐对明细,kev_v2/run/e2.json + kev_v2/pub_e2.json
+kev_next,tight,E0,1,E0_tight_score,E0_tight_threshold,E0_tight_accept,2.640625,原逐对明细,kev_solo/hard/full1.json
+kev_next,tight,loss,2,loss_tight_score,loss_tight_threshold,loss_tight_accept,3.484375,原逐对明细,kev_solo/loss/full2.json
+kev_next,tight,E1,1,E1_tight_score,E1_tight_threshold,E1_tight_accept,2.71875,原逐对明细,kev_next/E1/full1.json
+kev_next,tight,C,8,C_tight_score,C_tight_threshold,C_tight_accept,2.3125,原逐对明细,kev_next/runs/C/full8.json
+kev_next,tight,E2,80,E2_tight_score,E2_tight_threshold,E2_tight_accept,1.453125,原逐对明细,kev_next/runs/E2/full80.json
+kev_next,tight,E3_5,24,E3_5_tight_score,E3_5_tight_threshold,E3_5_tight_accept,2.109375,原逐对明细,kev_next/runs/E3_5/full24.json
+kev_next,tight,E3_10,24,E3_10_tight_score,E3_10_tight_threshold,E3_10_tight_accept,2.171875,原逐对明细,kev_next/runs/E3_10/full24.json
+kev_next,tight,E3_20,24,E3_20_tight_score,E3_20_tight_threshold,E3_20_tight_accept,2.171875,原逐对明细,kev_next/runs/E3_20/full24.json
+kev_next,tight,E4,8,E4_tight_score,E4_tight_threshold,E4_tight_accept,2.328125,原逐对明细,kev_next/runs/E4/full8.json
+kev_next,tight,E5_30,8,E5_30_tight_score,E5_30_tight_threshold,E5_30_tight_accept,2.328125,原逐对明细,kev_next/runs/E5_30/full8.json
+kev_next,tight,E5_50,8,E5_50_tight_score,E5_50_tight_threshold,E5_50_tight_accept,2.359375,原逐对明细,kev_next/runs/E5_50/full8.json
+kev_next,tight,E5_70,8,E5_70_tight_score,E5_70_tight_threshold,E5_70_tight_accept,2.359375,原逐对明细,kev_next/runs/E5_70/full8.json
+kev_next,tight,E5_100,8,E5_100_tight_score,E5_100_tight_threshold,E5_100_tight_accept,2.359375,原逐对明细,kev_next/runs/E5_100/full8.json
+kev_next,tight,E6,8,E6_tight_score,E6_tight_threshold,E6_tight_accept,2.328125,原逐对明细,kev_next/runs/E6/full8.json
+kev_next,tight,E7,8,E7_tight_score,E7_tight_threshold,E7_tight_accept,2.296875,原逐对明细,kev_next/runs/E7/full8.json
+kev_next,tight,repeat_E3_10,24,repeat_E3_10_tight_score,repeat_E3_10_tight_threshold,repeat_E3_10_tight_accept,2.234375,原逐对明细,kev_next/runs/repeat_E3_10/full24.json
+kev_next,tight,repeat_E2,80,repeat_E2_tight_score,repeat_E2_tight_threshold,repeat_E2_tight_accept,1.453125,原逐对明细,kev_next/runs/repeat_E2/full80.json
+kev_next,mid,nli,0,nli_mid_score,nli_mid_threshold,nli_mid_accept,0.9523358941078186,原逐对明细,"kev_v2/{ext,pub}_nli.json"
+kev_next,mid,old,1,old_mid_score,old_mid_threshold,old_mid_accept,2.375,原逐对明细,kev_v2/run/e1.json + kev_v2/pub_e1.json
+kev_next,mid,E0,1,E0_mid_score,E0_mid_threshold,E0_mid_accept,2.640625,原逐对明细,kev_solo/hard/full1.json
+kev_next,mid,loss,1,loss_mid_score,loss_mid_threshold,loss_mid_accept,1.984375,原逐对明细,kev_solo/loss/full1.json
+kev_next,mid,E1,1,E1_mid_score,E1_mid_threshold,E1_mid_accept,2.3125,原逐对明细,kev_next/E1/full1.json
+kev_next,mid,C,8,C_mid_score,C_mid_threshold,C_mid_accept,2.3125,原逐对明细,kev_next/runs/C/full8.json
+kev_next,mid,E2,8,E2_mid_score,E2_mid_threshold,E2_mid_accept,2.3125,原逐对明细,kev_next/runs/E2/full8.json
+kev_next,mid,E3_5,80,E3_5_mid_score,E3_5_mid_threshold,E3_5_mid_accept,1.828125,原逐对明细,kev_next/runs/E3_5/full80.json
+kev_next,mid,E3_10,48,E3_10_mid_score,E3_10_mid_threshold,E3_10_mid_accept,2.109375,原逐对明细,kev_next/runs/E3_10/full48.json
+kev_next,mid,E3_20,48,E3_20_mid_score,E3_20_mid_threshold,E3_20_mid_accept,2.171875,原逐对明细,kev_next/runs/E3_20/full48.json
+kev_next,mid,E4,8,E4_mid_score,E4_mid_threshold,E4_mid_accept,2.328125,原逐对明细,kev_next/runs/E4/full8.json
+kev_next,mid,E5_30,8,E5_30_mid_score,E5_30_mid_threshold,E5_30_mid_accept,2.328125,原逐对明细,kev_next/runs/E5_30/full8.json
+kev_next,mid,E5_50,8,E5_50_mid_score,E5_50_mid_threshold,E5_50_mid_accept,2.359375,原逐对明细,kev_next/runs/E5_50/full8.json
+kev_next,mid,E5_70,8,E5_70_mid_score,E5_70_mid_threshold,E5_70_mid_accept,2.359375,原逐对明细,kev_next/runs/E5_70/full8.json
+kev_next,mid,E5_100,8,E5_100_mid_score,E5_100_mid_threshold,E5_100_mid_accept,2.359375,原逐对明细,kev_next/runs/E5_100/full8.json
+kev_next,mid,E6,8,E6_mid_score,E6_mid_threshold,E6_mid_accept,2.328125,原逐对明细,kev_next/runs/E6/full8.json
+kev_next,mid,E7,80,E7_mid_score,E7_mid_threshold,E7_mid_accept,1.421875,原逐对明细,kev_next/runs/E7/full80.json
+kev_next,mid,repeat_E3_10,48,repeat_E3_10_mid_score,repeat_E3_10_mid_threshold,repeat_E3_10_mid_accept,2.234375,原逐对明细,kev_next/runs/repeat_E3_10/full48.json
+kev_next,mid,repeat_E2,8,repeat_E2_mid_score,repeat_E2_mid_threshold,repeat_E2_mid_accept,2.34375,原逐对明细,kev_next/runs/repeat_E2/full8.json
+kev_solo,main,nli,0,nli_score,nli_threshold,nli_accept,0.8625534176826477,原逐对明细,"kev_v2/{ext,pub}_nli.json"
+kev_solo,main,v2,1,v2_score,v2_threshold,v2_accept,1.4375,原逐对明细,kev_v2/run/e1.json + kev_v2/pub_e1.json
+kev_solo,main,loss,1,loss_score,loss_threshold,loss_accept,1.28125,原逐对明细,kev_solo/loss/full1.json
+kev_solo,main,hard,1,hard_score,hard_threshold,hard_accept,1.3125,原逐对明细,kev_solo/hard/full1.json
+kev_solo,main,layers,2,layers_score,layers_threshold,layers_accept,0.34375,原逐对明细,kev_solo/layers/full2.json
+kev_solo,tight,nli,0,nli_tight_score,nli_tight_threshold,nli_tight_accept,0.9523358941078186,原逐对明细,"kev_v2/{ext,pub}_nli.json"
+kev_solo,tight,v2,2,v2_tight_score,v2_tight_threshold,v2_tight_accept,3.25,原逐对明细,kev_v2/run/e2.json + kev_v2/pub_e2.json
+kev_solo,tight,loss,2,loss_tight_score,loss_tight_threshold,loss_tight_accept,3.484375,原逐对明细,kev_solo/loss/full2.json
+kev_solo,tight,hard,1,hard_tight_score,hard_tight_threshold,hard_tight_accept,2.640625,原逐对明细,kev_solo/hard/full1.json
+kev_solo,tight,layers,2,layers_tight_score,layers_tight_threshold,layers_tight_accept,0.6328125,原逐对明细,kev_solo/layers/full2.json
+kev_solo/head,main,head,5,head_score,head_threshold,head_accept,1.203125,原逐对明细,kev_solo/head/full5.json
+kev_solo/head,tight,head,60,head_tight_score,head_tight_threshold,head_tight_accept,0.984375,原逐对明细,kev_solo/head/full60.json
+kev_next/E8,ordinary,nli,0,nli_score,nli_threshold,nli_accept,0.8625534176826477,原逐对明细,"kev_v2/{ext,pub}_nli.json"
+kev_next/E8,midpoint,nli,0,nli_midpoint_score,nli_midpoint_threshold,nli_midpoint_accept,0.8606912791728973,按原始分数及固定阈值补列,"kev_v2/{ext,pub}_nli.json"
+kev_next/E8,ordinary,E0,1,E0_score,E0_threshold,E0_accept,1.3125,原逐对明细,kev_solo/hard/full1.json
+kev_next/E8,midpoint,E0,1,E0_midpoint_score,E0_midpoint_threshold,E0_midpoint_accept,1.8984375,按原始分数及固定阈值补列,kev_solo/hard/full1.json
+kev_next/E8,ordinary,E3_10,48,E3_10_score,E3_10_threshold,E3_10_accept,0.8125,原逐对明细,kev_next/runs/E3_10/full48.json
+kev_next/E8,midpoint,E3_10,48,E3_10_midpoint_score,E3_10_midpoint_threshold,E3_10_midpoint_accept,1.4375,按原始分数及固定阈值补列,kev_next/runs/E3_10/full48.json
+kev_next/E8,ordinary,E8,80,E8_ordinary_score,E8_ordinary_threshold,E8_ordinary_accept,-0.484375,按原始分数及固定阈值补列,kev_next/runs/E8/full80.json
+kev_next/E8,midpoint,E8,80,E8_score,E8_threshold,E8_accept,-0.3984375,原逐对明细,kev_next/runs/E8/full80.json
+kev_next/E8,ordinary,E8_repeat,80,E8_repeat_ordinary_score,E8_repeat_ordinary_threshold,E8_repeat_ordinary_accept,-0.484375,按原始分数及固定阈值补列,kev_next/runs/E8_repeat/full80.json
+kev_next/E8,midpoint,E8_repeat,80,E8_repeat_score,E8_repeat_threshold,E8_repeat_accept,-0.40625,原逐对明细,kev_next/runs/E8_repeat/full80.json
+kev_next/calibration,cal,nli,0,nli_score,nli_threshold,nli_accept,0.8625534176826477,原逐对明细,"kev_v2/{ext,pub}_nli.json"
+kev_next/calibration,cal,E0,1,E0_cal_score,E0_cal_threshold,E0_cal_accept,2.5937500000000004,原逐对明细,kev_solo/hard/full1.json
+kev_next/calibration,cal,E3_10,48,E3_10_cal_score,E3_10_cal_threshold,E3_10_cal_accept,2.0937500000000004,原逐对明细,kev_next/runs/E3_10/full48.json
+kev_v2,,nli,0,nli_score,nli_threshold,nli_accept,0.8625534176826477,原逐对明细,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,nli_strict,0,nli_strict_score,nli_strict_threshold,nli_strict_accept,0.9523358941078186,按原始分数及固定阈值补列,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,nli_both,0,nli_both_score,nli_both_threshold,nli_both_accept,0.06437563896179199,原逐对明细,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,nli_both_strict,0,nli_both_strict_score,nli_both_strict_threshold,nli_both_strict_accept,0.9375790357589722,按原始分数及固定阈值补列,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,kev1,1,kev1_score,kev1_threshold,kev1_accept,0.9999489784240723,原逐对明细,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,kev1_strict,1,kev1_strict_score,kev1_strict_threshold,kev1_strict_accept,0.9999667406082153,按原始分数及固定阈值补列,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,qwen_pair,0,qwen_pair_score,qwen_pair_threshold,qwen_pair_accept,9.603972803075592,原逐对明细,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,qwen_pair_strict,0,qwen_pair_strict_score,qwen_pair_strict_threshold,qwen_pair_strict_accept,17.118095550958316,按原始分数及固定阈值补列,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,fusion,1,fusion_score,fusion_threshold,fusion_accept,10.18445814119605,原逐对明细,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,fusion_strict,1,fusion_strict_score,fusion_strict_threshold,fusion_strict_accept,10.18445814119605,按原始分数及固定阈值补列,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,kev_v2,1,kev_v2_score,kev_v2_threshold,kev_v2_accept,1.4375,原逐对明细,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,kev_v2_strict,2,kev_v2_strict_score,kev_v2_strict_threshold,kev_v2_strict_accept,3.25,按原始分数及固定阈值补列,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,v2_pair,2,v2_pair_score,v2_pair_threshold,v2_pair_accept,3.232450567063922,原逐对明细,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,v2_pair_strict,2,v2_pair_strict_score,v2_pair_strict_threshold,v2_pair_strict_accept,3.8253091502740486,按原始分数及固定阈值补列,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,blend,2,blend_score,blend_threshold,blend_accept,2.2638425724443576,原逐对明细,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,blend_strict,2,blend_strict_score,blend_strict_threshold,blend_strict_accept,3.939929259169862,按原始分数及固定阈值补列,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,guard,1,guard_score,guard_threshold,guard_accept,1.0,原逐对明细,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,guard_v2,1,guard_v2_score,guard_v2_threshold,guard_v2_accept,1.0,原逐对明细,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,guard_tight,2,guard_tight_score,guard_tight_threshold,guard_tight_accept,1.0,原逐对明细,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,,guard_qwen,0,guard_qwen_score,guard_qwen_threshold,guard_qwen_accept,1.0,原逐对明细,"kev_v2/{ext,pub}_{nli,kev,qwen}.json + run/e{1,2}.json + pub_e{1,2}.json"
+kev_v2,sensitivity,nli,,,,nli,,原逐对判定,kev_v2/sensitivity_rows.csv
+kev_v2,sensitivity,nli_both,,,,nli_both,,原逐对判定,kev_v2/sensitivity_rows.csv
+kev_v2,sensitivity,guard,,,,guard,,原逐对判定,kev_v2/sensitivity_rows.csv
+kev_v2,sensitivity,guard_v2,,,,guard_v2,,原逐对判定,kev_v2/sensitivity_rows.csv
+kev_v2,sensitivity,guard_first_strict,,,,guard_first_strict,,原逐对判定,kev_v2/sensitivity_rows.csv
+kev_v2,sensitivity,guard_retrained_strict,,,,guard_retrained_strict,,原逐对判定,kev_v2/sensitivity_rows.csv
+kev_v2,sensitivity,both_kev,,,,both_kev,,原逐对判定,kev_v2/sensitivity_rows.csv
+kev_v2,sensitivity,both_kev_strict,,,,both_kev_strict,,原逐对判定,kev_v2/sensitivity_rows.csv

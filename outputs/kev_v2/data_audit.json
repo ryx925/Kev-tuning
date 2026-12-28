@@ -1,0 +1,43 @@
+{
+ "events": 337,
+ "n": 674,
+ "mix": {
+  "new": 320,
+  "reused": 354
+ },
+ "types": {
+  "role_reversal": 72,
+  "wrong_object": 50,
+  "reported_as_fact": 24,
+  "unsupported_detail": 56,
+  "completion": 34,
+  "omission": 22,
+  "merge": 18,
+  "wrong_action": 24,
+  "negation": 20,
+  "action": 204,
+  "shorten": 50,
+  "place": 36,
+  "day_swap": 32,
+  "place_swap": 32
+ },
+ "omitted_events": {
+  "duplicate": 3,
+  "missing_place": 12,
+  "time_place_subsample": 64
+ },
+ "window_words": 196,
+ "held": {
+  "validation": 211,
+  "test": 213,
+  "external": 169
+ },
+ "hash": {
+  "hand/events.jsonl": "bbbcf5033c8ecf8ccace0f791f2f9c9512b7e9fdb07cca830775b04562841408",
+  "v2_train.jsonl": "cf0c5c0f9863282504ce24d2a6b9db3f7c8815f2174b512e69732ed26cd7431f",
+  "v2_eval.jsonl": "2a364fda3e216bf7a915af539823921495f0ae8b07029afbde4c4d90295c2a20",
+  "pilot_ext.jsonl": "7fc153190243653819946c3b08061fcfc09b038cf5d34d4d2863f880040118bf",
+  "plan.json": "7c7fa78eea3635f3ef8f19f077d33456e1e6334e0b089e1fea5521b7711eeaac",
+  "../sft_cross_genre/predictions.jsonl": "c0755488290cd760569ab92a48f40e5d6bbdb1e6dc9ce669f06100dbfefc8bb7"
+ }
+}

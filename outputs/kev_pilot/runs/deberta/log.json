@@ -1,0 +1,61 @@
+{
+ "seed": 1227,
+ "batch": 8,
+ "lr": 2e-05,
+ "mode": "deberta",
+ "gpu": "NVIDIA GeForce RTX 5060 Ti",
+ "torch": "2.11.0+cu128",
+ "peft": "0.21.0",
+ "transformers": "5.17.0",
+ "train": 512,
+ "eval": 520,
+ "input_hashes": {
+  "plan.json": "05be6442c7411a77c85be6308b9f419d3ad9b5a378cfe6343597dc7a97584680",
+  "data/kev_train.jsonl": "1918f315a94b6805dffb05afd323052670768f0a6adb363c20197d67be348d18",
+  "data/eval_inputs.jsonl": "3a49c82092c13251f96fa43127302ae70454920f776b99e0b78309e25499ea26",
+  "resources/kev_model.py": "2ff3b2e67c048e3bc5a0d1a32aafe50804ed315a5564fce06bb4b95697c5271c",
+  "resources/kev_api.py": "2261186f0600aa1ff1425c6b7c2a305922e77c14e7d3021e62aaaba4bd5ead06"
+ },
+ "steps": [
+  {
+   "epoch": 1,
+   "loss": 0.12170407471649014,
+   "seconds": 9.416386302909814,
+   "rate": 54.373300279936885,
+   "steps": 64,
+   "peak_mib": 5710.5107421875
+  },
+  {
+   "epoch": 2,
+   "loss": 0.07487790312291054,
+   "seconds": 8.568695886991918,
+   "rate": 59.75238318088332,
+   "steps": 64,
+   "peak_mib": 5710.5107421875
+  }
+ ],
+ "eval_stats": [
+  {
+   "epoch": 1,
+   "seconds": 2.4536288700765,
+   "rate": 211.93099182264973,
+   "peak_mib": 5710.5107421875
+  },
+  {
+   "epoch": 2,
+   "seconds": 2.460550963995047,
+   "rate": 211.3347813595812,
+   "peak_mib": 5710.5107421875
+  }
+ ],
+ "deberta": [
+  "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+  "6f5cf0a2b59cabb106aca4c287eed12e357e90eb"
+ ],
+ "max_length": 283,
+ "filtered": 0,
+ "nli_seconds": 1.4337812489829957,
+ "finetune_precision": "fp32",
+ "nli_precision": "fp16",
+ "trainable": 184424451
+}

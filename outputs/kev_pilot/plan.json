@@ -1,0 +1,27 @@
+{
+  "primary": "nonliteral SFT, both Y or both N, 135 validation (100/35), 121 historical test (86/35); X = upstream mismatch, D/U = abstain from benchmarking",
+  "fpr_cap": 0.1,
+  "threshold_rule": "On validation only, enumerate each unique score plus reject-all. Minimize FN then FP then earlier epoch then highest threshold. No test tuning.",
+  "epochs": [
+    1,
+    2
+  ],
+  "sensitivity": [
+    0.05,
+    0.2
+  ],
+  "seed": 1227,
+  "batch": 8,
+  "lr": 0.00002,
+  "bootstrap": "paired split_group 5000 replicates, fixed thresholds",
+  "baselines": [
+    "literal",
+    "NLI entailment G->P",
+    "Kev pretrained",
+    "Kev tuned with context",
+    "Kev tuned without context",
+    "DeBERTa tuned with context"
+  ],
+  "replay": "all automatically paired nonliteral SFT outputs, also score YY-only oracle. Lock mappings; count X/D/U gains separately.",
+  "challenge": "96 held-out constructed pairs. Separate from the SFT denominator."
+}

@@ -1,0 +1,24 @@
+{
+ "seed": 1229,
+ "model": "Single jaredpalmer/kev-0.8b with existing native LoRA and pointer head. No added modules. No distillation or NLI input. Only training split used for additional supervision.",
+ "purpose": "E1 completes a 2x2 data/loss ablation. E2 to E7 are shorter independent continued fine-tuning from E0, not full restarts. Same frozen first 23 layers and last attention, updating the native final MLP LoRA matrices and head. Check cached execution against full forwards. Training/tuning separate from final labels. Held sets previously studied; no new independent test claim.",
+ "E0": "../kev_solo/hard/epoch1",
+ "E1": "All LoRA and pointer head, same schedule as E0 from published weights but original smoothed CE and 0.15 paired ranking.",
+ "E2": "Refresh all training scores every 8 steps, replacement sampling with 25% ordinary positive, 20% ordinary negative, 25% hard positive, 30% hard negative. Hard pools are their bottom/top quartile.",
+ "E3": "Partial AUC surrogate: top 5, 10, 20% of all training negatives rescored every 8 steps, compare their updated scores with current positives, 1.5 margin. Full gradients on both sides.",
+ "E4": "Counterfactual candidates, paired margin and supervised contrastive learning on normalized existing pointer query representations with same label positives and opposite label negatives. No projection layer.",
+ "E5": "Actual SFT candidate pool using blind AI votes, balanced with replacement within class. Compare 0, 30, 50, 70, 100 percent real candidates. Sampling fraction of rows, not unique examples.",
+ "E6": "R-Drop, two independent LoRA dropout passes, symmetric KL.",
+ "E7": "Combine the best validation E3 fraction and E5 fraction (including 0) with dynamic mining and R-Drop. Use contrastive term if E4 gives more validation TP than the matched short-training control.",
+ "lr": 0.000012,
+ "batch": 100,
+ "steps": [
+  8,
+  24,
+  48,
+  80
+ ],
+ "repeat_seed": 1230,
+ "validation": "Original validation only. Require both FPR and upstream X pass rate <= cap of .10 or .05. Maximize TP, then minimize FP, accepted X, updates, finally earlier listed method. Comparison additionally to the historical NLI (37.33% F1). Selection restricted to new E1-E7, including control. Secondary global ranking at equal FPR is diagnostic only. No deployment calibration on test.",
+ "goal": "At least +10 percentage points of F1 vs original NLI and FPR <=10% on 715 public; disclose actual false positives, CIs and new vs old. Use extra seed for sensitivity of selected continuation."
+}

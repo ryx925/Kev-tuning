@@ -1,0 +1,48 @@
+{
+ "n": 1492,
+ "events": 746,
+ "new_rows": 818,
+ "units": {
+  "new": 320,
+  "reused": 354,
+  "hard_a": 262,
+  "hard_b": 290,
+  "hard_c": 266
+ },
+ "duplicates": {
+  "b": 5,
+  "c": 5
+ },
+ "types": {
+  "object": 112,
+  "merge": 168,
+  "omission": 158,
+  "role": 164,
+  "purpose": 44,
+  "intent": 48,
+  "completion": 38,
+  "sequence": 2,
+  "participant": 18,
+  "recipient": 14,
+  "topic": 8,
+  "audience": 2,
+  "place": 14,
+  "amount": 2,
+  "outcome": 22,
+  "sender": 2,
+  "direction": 2
+ },
+ "literal_refs": 281,
+ "new_events": 409,
+ "overlap": 0,
+ "sha256": {
+  "expanded.jsonl": "f178bfb117cfc25eb51dafc1b91195e5c0abcb0fb8b8539118080ad3c73a7b04",
+  "expanded_sources.jsonl": "a936d491f2543c98097afb613b9d592b7cc53efe3da7baf9783aa8a913b80029",
+  "hard_a.jsonl": "226524185f01e1c730a791cc6c6b6830755a9db4f64934db533a4f454cc56d5c",
+  "hard_b.jsonl": "b4db0181063069e004866975dd5c56f33e250f4be4ba7053756d1dfdbb7bffde",
+  "hard_c.jsonl": "df3005437419e1badb5e0ca5355e9c8083aaa0987b782daf66a657feca138c07",
+  "../../RL-test/datasets/activity_chains_refined_20261217/train.jsonl": "1587f5f16dec4685957f6c664c58cdf669c6794d7e05acdc512abfd5c9d0a2b0",
+  "../kev_v2/v2_train.jsonl": "cf0c5c0f9863282504ce24d2a6b9db3f7c8815f2174b512e69732ed26cd7431f",
+  "build_solo.py": "e2add0febf610bbb75c67a7e311ec1ea2eb825512e9a4e50cb6c2275edacf968"
+ }
+}

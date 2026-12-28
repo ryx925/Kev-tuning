@@ -1,0 +1,22 @@
+{
+ "same_batch_drift": 0.0,
+ "regrouped_maxdiff": 0.078125,
+ "regrouped_changed": 39,
+ "trainable": 524800,
+ "train": 1492,
+ "worst_negatives": 75,
+ "freeze_sec": 96.26696720905602,
+ "train_loop_sec": 3.3410997630562633,
+ "peak_mib": 3595.806640625,
+ "sha": {
+  "solo_head.py": "bd30d9b6a957871c67167670964133e2665356d8b43c0565291c8d8340a209d9",
+  "head_plan.json": "f62c7936439f246e6045e995a63d3036e835a494c5aa4ad4b72aaf4909fc6fa2",
+  "expanded.jsonl": "f178bfb117cfc25eb51dafc1b91195e5c0abcb0fb8b8539118080ad3c73a7b04",
+  "dev.jsonl": "13cbb8a4e9b3f61992eccc97b476cc9037b1b578886c9a21fcccfaeecc4802fd",
+  "../kev_v2/run/epoch1/head.pt": "bdb1a8d252fdc44b4e8c9addaf88aa199a898c8915ed00d3454ceab94122872f",
+  "../kev_v2/run/epoch1/adapter_model.safetensors": "f9e841bacc1891c1a03a820ddcdbd1ca76964658d8097c229f34e851b64ed3f9",
+  "head/locked.json": "f49dff41d31ad52de63b8df54667812dc43eea4238fde58d5fa342cc38212d21",
+  "head/epoch5/head.pt": "59227fdde33117655bc201118cc3e7fc8c23dbf2a529def7e60c039631ed30b1",
+  "head/epoch60/head.pt": "36a59977b6c1c5a612ca727483cc69cd7e3f95a503f41725f184e3970a95e247"
+ }
+}

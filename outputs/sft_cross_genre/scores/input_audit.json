@@ -1,0 +1,156 @@
+{
+  "reference_status": "model preannotations, partially reviewed; not human gold",
+  "evaluation_files_sha256": {
+    "generalization/inputs.jsonl": "6e3353c66ee63159ba2f254c4931f3ad42cfc90a1702457dbe1f1eb937c9bd8f",
+    "generalization/test.jsonl": "66dc463df5d64a109168a1def59743852687e4bcb5cd1d6d162eebd620aa41e5",
+    "generalization/index.csv": "fea92a4b7d4e751b0042faeb2ae59b05f5bd29e857330a39f376e12b02099b29",
+    "README.md": "cf488f404a81c638b139698bfc72c8a145ac1db62bcc5f8a0167651e7a3c3e38",
+    "manifest.json": "7a704950d81f011a92a30c601e7e61a151c3c1752a56a6379c3279a7e5daaa83",
+    "overlap_check.json": "3219b17d95748528e6d42c1dd3c895bfa61da633af6b300bf8d75ebf76975da5",
+    "system_prompt.txt": "fa56b25667bbe2255c936596c30b6671a1abec865572f7eda6e0cf6267a24aa2"
+  },
+  "sha256sums_sha256": "4bf9e150b8e06cecd460ec17a43a6f702a6a746c3fee68f54a1186fd03b080dc",
+  "evaluation_files_verified": 7,
+  "scope": "Generalization evaluation only; no supplemental corpus loaded.",
+  "dataset": "activity_chains_cross_genre_20261226",
+  "sample_totals": {
+    "records": 200,
+    "word_count": 69362,
+    "empty": 12,
+    "with_edges": 135,
+    "with_5plus_node_chain": 49,
+    "chains": 571,
+    "nodes": 1223,
+    "edges": 652,
+    "with_travel_attributes": 139
+  },
+  "genre_counts": {
+    "远程联系与转述": {
+      "records": 13,
+      "word_count": 4121,
+      "empty": 0,
+      "with_edges": 10,
+      "with_5plus_node_chain": 2,
+      "chains": 57,
+      "nodes": 77,
+      "edges": 20,
+      "with_travel_attributes": 0
+    },
+    "行程与活动预告": {
+      "records": 18,
+      "word_count": 4803,
+      "empty": 5,
+      "with_edges": 8,
+      "with_5plus_node_chain": 1,
+      "chains": 44,
+      "nodes": 67,
+      "edges": 23,
+      "with_travel_attributes": 0
+    },
+    "个人游记": {
+      "records": 33,
+      "word_count": 16651,
+      "empty": 0,
+      "with_edges": 32,
+      "with_5plus_node_chain": 29,
+      "chains": 71,
+      "nodes": 400,
+      "edges": 329,
+      "with_travel_attributes": 124
+    },
+    "人物行程新闻": {
+      "records": 70,
+      "word_count": 24390,
+      "empty": 0,
+      "with_edges": 56,
+      "with_5plus_node_chain": 16,
+      "chains": 271,
+      "nodes": 496,
+      "edges": 225,
+      "with_travel_attributes": 12
+    },
+    "取消、延期或受阻": {
+      "records": 19,
+      "word_count": 5660,
+      "empty": 2,
+      "with_edges": 5,
+      "with_5plus_node_chain": 1,
+      "chains": 39,
+      "nodes": 55,
+      "edges": 16,
+      "with_travel_attributes": 0
+    },
+    "事故调查报告": {
+      "records": 47,
+      "word_count": 13737,
+      "empty": 5,
+      "with_edges": 24,
+      "with_5plus_node_chain": 0,
+      "chains": 89,
+      "nodes": 128,
+      "edges": 39,
+      "with_travel_attributes": 3
+    }
+  },
+  "sources": {
+    "wn": 120,
+    "bike": 18,
+    "pf": 15,
+    "raib": 32,
+    "maib": 15
+  },
+  "word_count_median": 311.5,
+  "snapshot": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\administrator\\projects\\RL-test\\sft\\run_refined_4b_B_2173ed7\\source_snapshot\\src",
+  "snapshot_sha256": {
+    "trip_chain/__init__.py": "2025748e4e3d67e23b7d4aed3bb028597ea55813ecb86cf2d9f36955cf964824",
+    "trip_chain/data/__init__.py": "5f09938953b8464f1243f699be53b624cdaa7fd8d9cbc4aeed55c263b72200bb",
+    "trip_chain/data/adjacent.py": "036102931d6853f0a1fb072bafc2ff3b8e28e70717a7dd3563841cef3a03c0f6",
+    "trip_chain/data/grpo.py": "59317238c51692373b2fdf79f19caca40b2481b7fc33c84739b154341510fe54",
+    "trip_chain/data/sft_input.py": "a401625a62a5eb24cae1c33228e8079af9e2111968777300c38d31f71d44cf28",
+    "trip_chain/evaluation/__init__.py": "cc5b5dbc2fe8b7b42a4d3f3dfac5021b4dce832661bbcbf4df74a617d28a2ab2",
+    "trip_chain/evaluation/adjacent.py": "b8a344fd62899e4cfd532a7ba91b10340bb934ad0a7dde84c6fa3737e9d8cc22",
+    "trip_chain/evaluation/chain_f1.py": "2a62396b7713bbf767a318ff7b7185a0ac2e9bd19fdbce71133ce8863a123950",
+    "trip_chain/training/__init__.py": "71d277f9c4caf12e5b7fc7cf05abfbb0fa91b06b8dbdfc0dee453c84d57f0ecd",
+    "trip_chain/training/field_loss.py": "d987cafd25b4cd23d4e37980f113cb9642baacf5a08a303b371472d689456c25",
+    "trip_chain/training/grpo_rewards.py": "675da6ec9763d3bc2930711ebc8a47319e5b9e243f1e28397f90b1abf74a426f"
+  },
+  "scorer": "adjacent.compare_adjacent with aliases=True; invalid output scored as empty prediction",
+  "score_py_sha256": "cdb890de59c03123c25880fb1ee07d0da54edc5e2b0988412bbaa53d77ac88af",
+  "inference_config_sha256": "95ba7d686308c12d9c5b94b1d237bcfa634df992307324135115a6c301be5805",
+  "adapter_sha256": "97efe1800afac25bc3a25f5f25cf17b52af64930cbce71acbe2a9d17bca8f3ea",
+  "system_prompt_changed_from_sft": true,
+  "dependencies": {
+    "python": "3.12.10",
+    "scipy": "1.18.1",
+    "numpy": "2.5.5"
+  },
+  "overlaps": {
+    "train": {
+      "rows": 1167,
+      "sha256": "1587f5f16dec4685957f6c664c58cdf669c6794d7e05acdc512abfd5c9d0a2b0",
+      "shared_ids": 0,
+      "exact_texts": 0,
+      "normalized_texts": 0,
+      "new_docs_matching_12_tokens": 0
+    },
+    "validation": {
+      "rows": 249,
+      "sha256": "36860d2d230b286b94943e402c704d11af887ba2a7378a22d84010a2c925dc88",
+      "shared_ids": 0,
+      "exact_texts": 0,
+      "normalized_texts": 0,
+      "new_docs_matching_12_tokens": 0
+    },
+    "test": {
+      "rows": 261,
+      "sha256": "2eedef7e9ea524c0efb0aa107c213226baddda1cfdd6b754b7791353eb310c7b",
+      "shared_ids": 0,
+      "exact_texts": 0,
+      "normalized_texts": 0,
+      "new_docs_matching_12_tokens": 0
+    }
+  },
+  "internal_duplicate_ids_or_texts_or_12_token_matches": 0,
+  "normalization": "NFKC then casefold, [a-z0-9]+ tokens, contiguous 12-token windows",
+  "limitations": "Cannot exclude paraphrases, common authors, or pretraining exposure."
+}

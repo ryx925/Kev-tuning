@@ -1,0 +1,12 @@
+{
+ "runs": {
+  "E1": {
+   "epochs": 2,
+   "lr": 0.000012,
+   "loss": "base",
+   "seed": 1228,
+   "schedule": "flat",
+   "data": "../kev_solo/expanded.jsonl"
+  }
+ }
+}

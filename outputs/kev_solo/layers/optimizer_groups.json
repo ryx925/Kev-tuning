@@ -1,0 +1,22 @@
+{
+ "before_freeze": 11347456,
+ "frozen": 5411328,
+ "updated": 5936128,
+ "layers": [
+  {
+   "name": "12:18",
+   "learning_rate": 7.2e-06,
+   "count": 2738688
+  },
+  {
+   "name": "18:24",
+   "learning_rate": 1.2e-05,
+   "count": 2672640
+  },
+  {
+   "name": "pointer_head",
+   "learning_rate": 2.16e-05,
+   "count": 524800
+  }
+ ]
+}

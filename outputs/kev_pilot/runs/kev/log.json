@@ -1,0 +1,70 @@
+{
+ "seed": 1227,
+ "batch": 8,
+ "lr": 2e-05,
+ "mode": "kev",
+ "gpu": "NVIDIA GeForce RTX 5060 Ti",
+ "torch": "2.11.0+cu128",
+ "peft": "0.21.0",
+ "transformers": "5.17.0",
+ "train": 512,
+ "eval": 520,
+ "input_hashes": {
+  "plan.json": "05be6442c7411a77c85be6308b9f419d3ad9b5a378cfe6343597dc7a97584680",
+  "data/kev_train.jsonl": "1918f315a94b6805dffb05afd323052670768f0a6adb363c20197d67be348d18",
+  "data/eval_inputs.jsonl": "3a49c82092c13251f96fa43127302ae70454920f776b99e0b78309e25499ea26",
+  "resources/kev_model.py": "2ff3b2e67c048e3bc5a0d1a32aafe50804ed315a5564fce06bb4b95697c5271c",
+  "resources/kev_api.py": "2261186f0600aa1ff1425c6b7c2a305922e77c14e7d3021e62aaaba4bd5ead06"
+ },
+ "steps": [
+  {
+   "epoch": 1,
+   "loss": 0.2503867184560926,
+   "seconds": 44.223971665953286,
+   "rate": 11.577431440744466,
+   "steps": 64,
+   "peak_mib": 4154.63330078125
+  },
+  {
+   "epoch": 2,
+   "loss": 0.0519936783372863,
+   "seconds": 43.28119900706224,
+   "rate": 11.829616825459397,
+   "steps": 64,
+   "peak_mib": 4154.63330078125
+  }
+ ],
+ "eval_stats": [
+  {
+   "epoch": 0,
+   "seconds": 13.880639813025482,
+   "rate": 37.462250083892826,
+   "peak_mib": 3391.58154296875
+  },
+  {
+   "epoch": 1,
+   "seconds": 12.46711982297711,
+   "rate": 41.70971382192311,
+   "peak_mib": 4154.63330078125
+  },
+  {
+   "epoch": 2,
+   "seconds": 12.482069529942237,
+   "rate": 41.659758323939286,
+   "peak_mib": 4154.63330078125
+  }
+ ],
+ "kev": [
+  "jaredpalmer/kev-0.8b",
+  "bf75a6a8848ea6960ff2ed108d9ed44c2941174f"
+ ],
+ "qwen": [
+  "Qwen/Qwen3.5-0.8B-Base",
+  "dc7cdfe2ee4154fa7e30f5b51ca41bfa40174e68"
+ ],
+ "checkpointing": true,
+ "temperature_pretrained": 2.3510958125672174,
+ "max_length": 335,
+ "filtered": 0,
+ "trainable": 11347456
+}

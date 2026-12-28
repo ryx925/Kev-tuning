@@ -1,0 +1,10 @@
+{
+ "samples": 1265,
+ "dev": 211,
+ "held": 1054,
+ "maxdiff": 0.0,
+ "mismatches": 0,
+ "verified_from": "cli_tight.jsonl",
+ "adapter": "2b8b0f0758d22751443f7b0a1c115d4347aadcee63fa16a13c3060024bf3320f",
+ "script_sha256": "c1d847637c2c0714c3b22fd68ad1922d715c9483d5e34ed2b41c1af690c04bc0"
+}

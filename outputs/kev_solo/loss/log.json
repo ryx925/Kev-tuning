@@ -1,0 +1,52 @@
+{
+ "cfg": {
+  "epochs": 2,
+  "seed": 1228,
+  "lr": 1.2e-05,
+  "loss": "tail",
+  "data": "../kev_v2/v2_train.jsonl",
+  "schedule": "flat"
+ },
+ "python": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+ "torch": "2.11.0+cu128",
+ "peft": "0.21.0",
+ "transformers": "5.17.0",
+ "gpu": "NVIDIA GeForce RTX 5060 Ti",
+ "train": 674,
+ "filtered": 0,
+ "evaluation": 211,
+ "max_len": 438,
+ "trainable": 11347456,
+ "sha256": {
+  "design.json": "3663933f8391c5da9eb27b456fde9ff454012668e2c6d6a449baf8591f7084ce",
+  "../kev_v2/v2_train.jsonl": "cf0c5c0f9863282504ce24d2a6b9db3f7c8815f2174b512e69732ed26cd7431f",
+  "solo_opt.py": "b7868de13ef77f09911c445aa134095ca0809d31613a2499a7cb5c1c1240834c",
+  "dev.jsonl": "13cbb8a4e9b3f61992eccc97b476cc9037b1b578886c9a21fcccfaeecc4802fd",
+  "solo_train.py": "e321230f2f9604b873c3bdab023b4d3050af0ab86218a11bb4e5fde795414ef2",
+  "solo_loss.py": "119379c04acf873f2156593fef744899cce1a71cf6a4831b2dc239273c289bf7",
+  "../kev_pilot/resources/kev/adapter_model.safetensors": "9b908623acb162118575f4e7a94524f9c139c335be4bfb74d6cfceca01e1885a",
+  "../kev_pilot/resources/kev/head.pt": "f400bd12802b2b105ae45d6b03774a158a3db4fccff42413734ddca2e5c920b6"
+ },
+ "epochs": [
+  {
+   "epoch": 1,
+   "updates": 85,
+   "train_sec": 101.26730573701207,
+   "eval_sec": 8.211523610982113,
+   "eval_rate": 25.695596821740615,
+   "peak_mib": 4440.49072265625,
+   "ce": 0.5469966617465373,
+   "loss": 1.2311664161767026
+  },
+  {
+   "epoch": 2,
+   "updates": 85,
+   "train_sec": 99.2116685139481,
+   "eval_sec": 8.21459214494098,
+   "eval_rate": 25.68599831580756,
+   "peak_mib": 4440.49072265625,
+   "ce": 0.31635765328959115,
+   "loss": 0.5413266628626899
+  }
+ ]
+}

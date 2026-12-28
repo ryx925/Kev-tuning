@@ -1,0 +1,8 @@
+﻿Qwen3-4B SFT 第 3 轮，原测试集 261 篇
+可直接用浏览器打开 4B测试指标总结.html，无需联网。
+all_metrics.csv 提供按来源和文体拆分的各项 TP、预测数、参考数、精确率、召回率和 F1。比率为 0 到 1 的小数，delta_pp 为较严格基线增加的百分点。
+acceptance.csv 记录名称判定统计。acceptance_paired.csv 和 overall_paired.csv 提供分组配对抽样的差值区间。
+pairs_213.csv 中 g 是参考名称，p 是模型名称，a 与 b 是两次 AI 复核。Y 为通过，N 为拒绝，X 为上游错配，D 为意见分歧，U 为存疑。只有合并结果 vote 为 Y 或 N 的候选用于接受 F1。
+decisions.json 是各方法放行的候选键。replay_rows.csv 是按篇的计分结果，replay.csv 汇总来源。name_only 仅重计活动名称，name_instance 同时重计相关边和出行属性，confirmed 只保留经过双票认可的放行项。
+audit.json 记录源文件校验信息。report.py 可在解压目录中使用 Python 3.10 以上版本重新生成 HTML 与压缩包。
+recompute.py 复算全部指标，需在原项目 outputs/guard_v2_4b_test_261 下使用 RL-test/.venv 的 Python 运行。依赖本机原项目、原预测和已有打分，压缩包未附模型或原项目。无需重新推理。

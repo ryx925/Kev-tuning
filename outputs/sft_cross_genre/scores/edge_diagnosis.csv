@@ -1,0 +1,653 @@
+﻿id,genre,gold_chain,gold_edge,person,start,end,status
+X0005,个人游记,0,0,I,poured over maps,spent christmas eve on my own,neither_name
+X0005,个人游记,0,1,I,spent christmas eve on my own,took in at the tiny “hotel”,neither_name
+X0005,个人游记,0,2,I,took in at the tiny “hotel”,shared a stew,neither_name
+X0005,个人游记,0,3,I,shared a stew,got to peek behind the atlas mountains,neither_name
+X0005,个人游记,0,4,I,got to peek behind the atlas mountains,saw farms and lakes,neither_name
+X0005,个人游记,0,5,I,saw farms and lakes,biked on mostly gravel along road r704,neither_name
+X0005,个人游记,0,6,I,biked on mostly gravel along road r704,spent new years eve with a russian expat family,one_name
+X0005,个人游记,0,7,I,spent new years eve with a russian expat family,toasted together on new years eve,one_name
+X0005,个人游记,0,8,I,toasted together on new years eve,fixed a chain jam,neither_name
+X0005,个人游记,0,9,I,fixed a chain jam,listening to dare i care,neither_name
+X0005,个人游记,0,10,I,listening to dare i care,finished my biking,neither_name
+X0005,个人游记,2,0,a Russian expat family,toasted together on new years eve,went to bed early,neither_name
+X0010,人物行程新闻,0,0,Arnold Schwarzenegger,met on arrival in toronto,promote california wine,neither_name
+X0010,人物行程新闻,0,1,Arnold Schwarzenegger,promote california wine,gave autographs to his many fans,one_name
+X0010,人物行程新闻,0,2,Arnold Schwarzenegger,gave autographs to his many fans,promoting california fruits and vegetables,one_name
+X0010,人物行程新闻,0,3,Arnold Schwarzenegger,promoting california fruits and vegetables,was presented with a special olympics jacket,neither_name
+X0010,人物行程新闻,0,4,Arnold Schwarzenegger,was presented with a special olympics jacket,give a speech,one_name
+X0010,人物行程新闻,0,5,Arnold Schwarzenegger,give a speech,spoke to reporters about trade,one_name
+X0010,人物行程新闻,0,6,Arnold Schwarzenegger,spoke to reporters about trade,signed an agreement for stem cell research,neither_name
+X0010,人物行程新闻,0,7,Arnold Schwarzenegger,signed an agreement for stem cell research,signed an agreement today for low-carbon fuel standards,neither_name
+X0010,人物行程新闻,0,8,Arnold Schwarzenegger,signed an agreement today for low-carbon fuel standards,made a brief speech,neither_name
+X0010,人物行程新闻,0,9,Arnold Schwarzenegger,made a brief speech,put his bid for the ducks to win the 2007 stanley cup finals,neither_name
+X0010,人物行程新闻,1,0,Dalton McGuinty,met on arrival in toronto,signed an agreement for stem cell research,neither_name
+X0010,人物行程新闻,1,1,Dalton McGuinty,signed an agreement for stem cell research,signed an agreement today for low-carbon fuel standards,one_name
+X0010,人物行程新闻,1,2,Dalton McGuinty,signed an agreement today for low-carbon fuel standards,discussed vehicle emissions with reporters,one_name
+X0010,人物行程新闻,1,3,Dalton McGuinty,discussed vehicle emissions with reporters,backed the ottawa senators,neither_name
+X0022,人物行程新闻,0,0,Michel Martelly,installed a new cabinet including opposition members,swore in a new provisional electoral council (cep) of nine members,unmatched_actor
+X0027,人物行程新闻,0,0,Kevin Baugh,gave an interview,discussed the intermicronational community and league of small nations,neither_name
+X0027,人物行程新闻,0,1,Kevin Baugh,discussed the intermicronational community and league of small nations,had lunch,neither_name
+X0027,人物行程新闻,0,2,Kevin Baugh,had lunch,continued the meeting,neither_name
+X0027,人物行程新闻,0,3,Kevin Baugh,continued the meeting,announced the first official state visit,neither_name
+X0027,人物行程新闻,1,0,Grand Duke Paul,discussed the intermicronational community and league of small nations,had lunch,neither_name
+X0027,人物行程新闻,1,1,Grand Duke Paul,had lunch,continued the meeting,neither_name
+X0027,人物行程新闻,1,2,Grand Duke Paul,continued the meeting,had an informal dinner,neither_name
+X0036,人物行程新闻,0,0,Pope Benedict XVI,celebrated mass,said a prayer remembering 9/11 victims,match
+X0036,人物行程新闻,0,1,Pope Benedict XVI,said a prayer remembering 9/11 victims,visited his first house,match
+X0042,远程联系与转述,1,0,Robert Turner,called 911 the first time,called 911,one_name
+X0049,人物行程新闻,0,0,Gillian Gibbons,see some of the beautiful countryside,letting her students name a teddy bear,neither_name
+X0049,人物行程新闻,0,1,Gillian Gibbons,letting her students name a teddy bear,served time in prison,neither_name
+X0049,人物行程新闻,0,2,Gillian Gibbons,served time in prison,described her experience in sudan and in prison,neither_name
+X0049,人物行程新闻,5,0,Omar al-Bashir,met over gibbons’ release,pardoned gibbons,one_name
+X0053,人物行程新闻,0,0,Brant Webb,underwent a medical examination,showered,neither_name
+X0053,人物行程新闻,0,1,Brant Webb,showered,removed their location tags,neither_name
+X0053,人物行程新闻,0,2,Brant Webb,removed their location tags,embracing family and friends,neither_name
+X0053,人物行程新闻,0,3,Brant Webb,embracing family and friends,waved to the crowds,neither_name
+X0053,人物行程新闻,1,0,Todd Russell,underwent a medical examination,showered,neither_name
+X0053,人物行程新闻,1,1,Todd Russell,showered,removed their location tags,neither_name
+X0053,人物行程新闻,1,2,Todd Russell,removed their location tags,embracing family and friends,neither_name
+X0053,人物行程新闻,1,3,Todd Russell,embracing family and friends,waved to the crowds,neither_name
+X0056,个人游记,0,0,I,cycled in the jura mountains,stayed a few days in lyon,neither_name
+X0056,个人游记,0,1,I,stayed a few days in lyon,cycled across the massif central plateau,neither_name
+X0056,个人游记,0,2,I,cycled across the massif central plateau,ate well and had a few beers,neither_name
+X0056,个人游记,0,3,I,ate well and had a few beers,went to bed,neither_name
+X0056,个人游记,0,4,I,went to bed,googled the place,neither_name
+X0056,个人游记,0,5,I,googled the place,inspected the abandoned railway tunnel,neither_name
+X0056,个人游记,0,6,I,inspected the abandoned railway tunnel,discussed the railway tunnel,neither_name
+X0056,个人游记,0,7,I,discussed the railway tunnel,walked all the way through,neither_name
+X0056,个人游记,0,8,I,walked all the way through,cycled into and out of the canyon,neither_name
+X0056,个人游记,0,9,I,cycled into and out of the canyon,dipped my feet in the ocean,one_name
+X0070,人物行程新闻,0,0,Wen Jiabao,visited shakespeare's birthplace,"attended a scene from shakespeare's ""hamlet""",one_name
+X0070,人物行程新闻,0,1,Wen Jiabao,"attended a scene from shakespeare's ""hamlet""",toured the collection of treasures,neither_name
+X0070,人物行程新闻,0,2,Wen Jiabao,toured the collection of treasures,looked through a 17th-century folio of shakespeare's famous plays,neither_name
+X0070,人物行程新闻,0,3,Wen Jiabao,looked through a 17th-century folio of shakespeare's famous plays,talked about shakespeare,neither_name
+X0070,人物行程新闻,0,4,Wen Jiabao,talked about shakespeare,spoke to sky news about shakespeare,neither_name
+X0070,人物行程新闻,0,5,Wen Jiabao,spoke to sky news about shakespeare,held a bilateral meeting,neither_name
+X0070,人物行程新闻,4,0,Jeremy Hunt,discussed tourism with sky news,discussed cultural ties with the bbc,neither_name
+X0073,人物行程新闻,0,0,Shilpa Shetty,observed prime minister's question time,meeting mr blair himself,neither_name
+X0073,人物行程新闻,0,1,Shilpa Shetty,meeting mr blair himself,spoke to reporters about blair’s support,neither_name
+X0073,人物行程新闻,0,2,Shilpa Shetty,spoke to reporters about blair’s support,introduced to culture secretary tessa jowell,neither_name
+X0073,人物行程新闻,0,3,Shilpa Shetty,introduced to culture secretary tessa jowell,met in leicester,neither_name
+X0073,人物行程新闻,5,0,Reena Combo,attended the leicester meeting,commented on shetty’s visit,neither_name
+X0076,取消、延期或受阻,0,0,Grace Bowman,rode in the team test,spoke to the media about the events and her horse,neither_name
+X0076,取消、延期或受阻,0,1,Grace Bowman,spoke to the media about the events and her horse,riding third in the paralympic dressage individual championship test,neither_name
+X0076,取消、延期或受阻,1,0,Sally Francis,worked with bowman’s horse,commented on the horse’s problems,neither_name
+X0082,个人游记,0,0,I,did the spanish pyrenees,biked from madrid to valencia,neither_name
+X0082,个人游记,0,1,I,biked from madrid to valencia,biked from kassel in the middle of germany to perpignan,neither_name
+X0082,个人游记,0,2,I,biked from kassel in the middle of germany to perpignan,did much of the french pyrenees,neither_name
+X0082,个人游记,0,3,I,did much of the french pyrenees,studied maps of spain,neither_name
+X0082,个人游记,0,4,I,studied maps of spain,crossed the pyrenees by bike,neither_name
+X0082,个人游记,0,5,I,crossed the pyrenees by bike,cycled through the mountains,neither_name
+X0082,个人游记,0,6,I,cycled through the mountains,took a day off,neither_name
+X0082,个人游记,0,7,I,took a day off,evaluated various apps,neither_name
+X0082,个人游记,0,8,I,evaluated various apps,cycled on the via verde,neither_name
+X0082,个人游记,0,9,I,cycled on the via verde,biked through the olive groves,neither_name
+X0082,个人游记,0,10,I,biked through the olive groves,got myself photographed,one_name
+X0084,人物行程新闻,0,0,Sir Nicholas Winton,saved 669 mostly jewish children from future nazi oppression,received the order of the white lion,neither_name
+X0084,人物行程新闻,0,1,Sir Nicholas Winton,received the order of the white lion,met several children he saved,neither_name
+X0084,人物行程新闻,0,2,Sir Nicholas Winton,met several children he saved,thanked the audience,neither_name
+X0084,人物行程新闻,1,0,Miloš Zeman,awarded the order of the white lion to winton,awarded the order of the white lion in memoriam also to the late winston churchill,one_name
+X0084,人物行程新闻,1,1,Miloš Zeman,awarded the order of the white lion in memoriam also to the late winston churchill,apologized for the delay,one_name
+X0084,人物行程新闻,3,0,his wife,found documents in their attic,shared them with an historian,unmatched_actor
+X0089,人物行程新闻,0,0,the Dalai Lama,explained the nonpolitical purpose of his visit,has begun his visit to taiwan,neither_name
+X0091,个人游记,0,0,I,did the spanish side of the pyrenees,cycled through the mountains north of madrid,neither_name
+X0091,个人游记,0,1,I,cycled through the mountains north of madrid,had a day of biking across plains,neither_name
+X0091,个人游记,0,2,I,had a day of biking across plains,climbed up to lagunas de neila,neither_name
+X0091,个人游记,0,3,I,climbed up to lagunas de neila,spent a day strolling,neither_name
+X0091,个人游记,0,4,I,spent a day strolling,crossed the pyrenees on a gravel road,neither_name
+X0091,个人游记,0,5,I,crossed the pyrenees on a gravel road,cycled from larrau to bielle,neither_name
+X0091,个人游记,0,6,I,cycled from larrau to bielle,biking across col de marie blanque,one_name
+X0091,个人游记,0,7,I,biking across col de marie blanque,cycled to paris,one_name
+X0095,人物行程新闻,0,0,Condoleezza Rice,made a visit to mackay's nova scotia riding,thanked people in atlantic canada who helped thousands of americans,neither_name
+X0095,人物行程新闻,0,1,Condoleezza Rice,thanked people in atlantic canada who helped thousands of americans,met with members of mackay's family,neither_name
+X0095,人物行程新闻,0,2,Condoleezza Rice,met with members of mackay's family,addressed local dignitaries about family,neither_name
+X0095,人物行程新闻,0,3,Condoleezza Rice,addressed local dignitaries about family,took a stop at the tim horton's,neither_name
+X0095,人物行程新闻,0,4,Condoleezza Rice,took a stop at the tim horton's,"discussed a number of issues including border security, canada's role in afghanistan, and support for the war",one_name
+X0095,人物行程新闻,1,0,Peter MacKay,made a visit to mackay's nova scotia riding,took a stop at the tim horton's,neither_name
+X0095,人物行程新闻,1,1,Peter MacKay,took a stop at the tim horton's,"discussed a number of issues including border security, canada's role in afghanistan, and support for the war",one_name
+X0108,个人游记,0,0,I,go on a personal tour of the premises,ate lunch outdoors,one_name
+X0108,个人游记,0,1,I,ate lunch outdoors,take a walk down the main road through the center of town,one_name
+X0108,个人游记,0,2,I,take a walk down the main road through the center of town,had the prepaid dinner,one_name
+X0108,个人游记,0,3,I,had the prepaid dinner,ate a small breakfast,neither_name
+X0108,个人游记,0,4,I,ate a small breakfast,hike to the crater of andranotoraha,one_name
+X0108,个人游记,0,5,I,hike to the crater of andranotoraha,walk through the reeds,one_name
+X0108,个人游记,0,6,I,walk through the reeds,paddle across the lake,neither_name
+X0108,个人游记,0,7,I,paddle across the lake,visited ilôt de la vierge,neither_name
+X0115,个人游记,0,0,I,attended the erice meeting in 1999,attended the erice meeting in 2000,neither_name
+X0115,个人游记,0,1,I,attended the erice meeting in 2000,discussed treaty negotiations,neither_name
+X0115,个人游记,0,2,I,discussed treaty negotiations,hear short presentations about past and future projects,neither_name
+X0115,个人游记,0,3,I,hear short presentations about past and future projects,socialized with the participants,neither_name
+X0115,个人游记,0,4,I,socialized with the participants,explored chamonix,neither_name
+X0115,个人游记,0,5,I,explored chamonix,enjoyed the summit views,neither_name
+X0115,个人游记,0,6,I,enjoyed the summit views,went skiing in chamonix,neither_name
+X0115,个人游记,2,0,One participant from Sweden,told an anecdote in erice,recounts a disgusting anecdote about a chinese practice of cannibalizing aborted fetuses,one_name
+X0120,人物行程新闻,0,0,The Dalai Lama XIV,discussed accepting tibetan refugees,visited toronto,neither_name
+X0120,人物行程新闻,0,1,The Dalai Lama XIV,visited toronto,blessed the tibetan canadian community centre,one_name
+X0120,人物行程新闻,0,2,The Dalai Lama XIV,blessed the tibetan canadian community centre,"talked about ""the art of happiness"" to a crowd of 30,000 people",match
+X0120,人物行程新闻,0,3,The Dalai Lama XIV,"talked about ""the art of happiness"" to a crowd of 30,000 people",responded to china’s criticism,one_name
+X0126,远程联系与转述,4,0,Anthony Scaramucci,founded skybridge capital,fundraised for the gop primary campaigns of both scott walker and jeb bush,neither_name
+X0126,远程联系与转述,4,1,Anthony Scaramucci,fundraised for the gop primary campaigns of both scott walker and jeb bush,advised trump,neither_name
+X0126,远程联系与转述,4,2,Anthony Scaramucci,advised trump,had dinner,neither_name
+X0126,远程联系与转述,4,3,Anthony Scaramucci,had dinner,discussed the dinner leak by phone,neither_name
+X0126,远程联系与转述,4,4,Anthony Scaramucci,discussed the dinner leak by phone,requested to be redeployed to the us's export-import bank as chief strategy officer,neither_name
+X0132,个人游记,0,0,I,met at a sunrise breakfast,ask for directions,one_name
+X0132,个人游记,0,1,I,ask for directions,ate lunch,one_name
+X0132,个人游记,0,2,I,ate lunch,toured the colosseum,neither_name
+X0132,个人游记,0,3,I,toured the colosseum,doing some window shopping in the craft and junk stores surrounding the colosseum,neither_name
+X0132,个人游记,0,4,I,doing some window shopping in the craft and junk stores surrounding the colosseum,searching for the hotels and restaurants,neither_name
+X0132,个人游记,0,5,I,searching for the hotels and restaurants,settle on the oasis hotel,neither_name
+X0132,个人游记,0,6,I,settle on the oasis hotel,go out on the beach for a walk,one_name
+X0132,个人游记,0,7,I,go out on the beach for a walk,answered a police officer's questions,one_name
+X0132,个人游记,0,8,I,answered a police officer's questions,toured the island,neither_name
+X0132,个人游记,1,0,Paul Berkman,met at a sunrise breakfast,ask for directions,one_name
+X0132,个人游记,1,1,Paul Berkman,ask for directions,ate lunch,one_name
+X0132,个人游记,1,2,Paul Berkman,ate lunch,toured the colosseum,neither_name
+X0132,个人游记,1,3,Paul Berkman,toured the colosseum,doing some window shopping in the craft and junk stores surrounding the colosseum,neither_name
+X0132,个人游记,1,4,Paul Berkman,doing some window shopping in the craft and junk stores surrounding the colosseum,searching for the hotels and restaurants,neither_name
+X0132,个人游记,1,5,Paul Berkman,searching for the hotels and restaurants,settle on the oasis hotel,neither_name
+X0132,个人游记,1,6,Paul Berkman,settle on the oasis hotel,go out on the beach for a walk,one_name
+X0132,个人游记,1,7,Paul Berkman,go out on the beach for a walk,photographed the tripoli sign,one_name
+X0132,个人游记,1,8,Paul Berkman,photographed the tripoli sign,answered a police officer's questions,neither_name
+X0132,个人游记,1,9,Paul Berkman,answered a police officer's questions,toured the island,neither_name
+X0133,人物行程新闻,1,0,Tessa Jowell,welcomed the delegation,discussed the protests with the bbc,neither_name
+X0137,人物行程新闻,0,0,Benedict XVI,held a meeting,prayed in an evangelic-augsburg church,unmatched_actor
+X0137,人物行程新闻,0,1,Benedict XVI,prayed in an evangelic-augsburg church,said mass,unmatched_actor
+X0137,人物行程新闻,0,2,Benedict XVI,said mass,visited wadowice,unmatched_actor
+X0137,人物行程新闻,0,3,Benedict XVI,visited wadowice,visited kraków,unmatched_actor
+X0137,人物行程新闻,0,4,Benedict XVI,visited kraków,addressed young people in his speech,unmatched_actor
+X0138,取消、延期或受阻,0,0,Brandee Faria,filed a class action suit,discussed the losses of ticket holders,neither_name
+X0138,取消、延期或受阻,1,0,Aerosmith,began a world tour,canceled the show at maui's war memorial stadium,one_name
+X0138,取消、延期或受阻,1,1,Aerosmith,canceled the show at maui's war memorial stadium,apologized to fans,one_name
+X0138,取消、延期或受阻,1,2,Aerosmith,apologized to fans,performed at a concert,neither_name
+X0138,取消、延期或受阻,1,3,Aerosmith,performed at a concert,play a corporate event in honolulu,neither_name
+X0147,人物行程新闻,0,0,Queen Elizabeth II,received a state welcome,accepted flowers and chatted with the crowd,one_name
+X0147,人物行程新闻,0,1,Queen Elizabeth II,accepted flowers and chatted with the crowd,spent last night at government house,match
+X0147,人物行程新闻,1,0,Prince Phillip,received a state welcome,accepted flowers and chatted with the crowd,one_name
+X0147,人物行程新闻,1,1,Prince Phillip,accepted flowers and chatted with the crowd,spent last night at government house,match
+X0151,人物行程新闻,0,0,Bertrand Piccard,piloted solar impulse,discussed solar technology,neither_name
+X0157,个人游记,0,0,I,rented a gravel bike,cycled across the shtamë pass,neither_name
+X0157,个人游记,0,1,I,cycled across the shtamë pass,biked between ohrid and prespa lakes,neither_name
+X0157,个人游记,0,2,I,biked between ohrid and prespa lakes,cycled from korça to elbasan,neither_name
+X0163,人物行程新闻,0,0,Barack Obama,requested secret service protection,drove a dodge charger,neither_name
+X0163,人物行程新闻,0,1,Barack Obama,drove a dodge charger,toured the factory,neither_name
+X0163,人物行程新闻,0,2,Barack Obama,toured the factory,consulting reluctant top aides and secret service personnel,one_name
+X0163,人物行程新闻,0,3,Barack Obama,consulting reluctant top aides and secret service personnel,test drove a chevrolet volt,match
+X0163,人物行程新闻,0,4,Barack Obama,test drove a chevrolet volt,defended his investment in the auto industry,one_name
+X0165,人物行程新闻,0,0,Sir Ranulph Fiennes,joined a north pole expedition,climbed mount everest,neither_name
+X0165,人物行程新闻,0,1,Sir Ranulph Fiennes,climbed mount everest,training at a base camp in antarctica,neither_name
+X0165,人物行程新闻,0,2,Sir Ranulph Fiennes,training at a base camp in antarctica,fixed a ski with his bare hands,neither_name
+X0167,人物行程新闻,0,0,Alex Salmond,meeting his counterpart in northern ireland,addressed the northern ireland assembly,one_name
+X0173,人物行程新闻,0,0,Benazir Bhutto,attended a political rally,waving to her supporters,unmatched_actor
+X0175,人物行程新闻,0,0,Ayaan Hirsi Ali,wrote the script for submission,worked for the american enterprise institute,valid_empty
+X0175,人物行程新闻,1,0,Muslim extremists,assassinated theo van gogh,threatened to kill ali,valid_empty
+X0176,人物行程新闻,0,0,Barack Obama,held a meeting,spoke to victims of the storm,one_name
+X0176,人物行程新闻,0,1,Barack Obama,spoke to victims of the storm,has campaigned in wisconsin,one_name
+X0176,人物行程新闻,0,2,Barack Obama,has campaigned in wisconsin,responded to bloomberg's endorsement,neither_name
+X0176,人物行程新闻,1,0,Chris Christie,held a meeting,praised obama's response to the storm,neither_name
+X0176,人物行程新闻,3,0,Mitt Romney,"spoke at an event in the city of roanoke, virginia",launched a tv advert,unmatched_actor
+X0176,人物行程新闻,3,1,Mitt Romney,launched a tv advert,"spoke in doswell, virginia",unmatched_actor
+X0184,人物行程新闻,2,0,Alex Salmond,discussed scottish financial independence with reporters,held talks on scottish governance,invalid
+X0184,人物行程新闻,2,1,Alex Salmond,held talks on scottish governance,assessed the talks at a conference,invalid
+X0184,人物行程新闻,3,0,David Cameron,held talks on scottish governance,met with the sixteen conservatives currently sitting in the devolved scottish parliament,invalid
+X0184,人物行程新闻,3,1,David Cameron,met with the sixteen conservatives currently sitting in the devolved scottish parliament,outlined part of his spending plans,invalid
+X0184,人物行程新闻,3,2,David Cameron,outlined part of his spending plans,discussed fiscal autonomy at the conference,invalid
+X0186,人物行程新闻,0,0,Keiichi Iwasaki,toured japan,discussed his travels,neither_name
+X0193,个人游记,0,0,I,watched tv,meet many arabs from the region,one_name
+X0193,个人游记,0,1,I,meet many arabs from the region,joining them for coffee and lunch,one_name
+X0193,个人游记,0,2,I,joining them for coffee and lunch,attended presentations and discussions,neither_name
+X0193,个人游记,0,3,I,attended presentations and discussions,give my talk toward the end of the first day on “creating more efficient models for networked scientific data.”,one_name
+X0193,个人游记,0,4,I,give my talk toward the end of the first day on “creating more efficient models for networked scientific data.”,go for a long walk in the immediate neighborhood,one_name
+X0193,个人游记,0,5,I,go for a long walk in the immediate neighborhood,clear my e-mails,one_name
+X0193,个人游记,0,6,I,clear my e-mails,stop to buy some brazilian coffee for a gift,one_name
+X0193,个人游记,0,7,I,stop to buy some brazilian coffee for a gift,had lunch,neither_name
+X0193,个人游记,0,8,I,had lunch,get a tour of the library,neither_name
+X0193,个人游记,0,9,I,get a tour of the library,go for a quick tour of the harbor,one_name
+X0193,个人游记,0,10,I,go for a quick tour of the harbor,get dinner at the hotel,match
+X0201,人物行程新闻,0,0,Elizabeth II,attended a ceremonial welcome,had lunch,invalid
+X0201,人物行程新闻,0,1,Elizabeth II,had lunch,was shown the book of kells,invalid
+X0201,人物行程新闻,0,2,Elizabeth II,was shown the book of kells,laid a wreath at the garden of rememberance in dublin,invalid
+X0207,个人游记,0,0,I,cycled the alpine passes into italy,cycled up colle san carlo,neither_name
+X0207,个人游记,0,1,I,cycled up colle san carlo,cycled down the valley to aosta,neither_name
+X0208,人物行程新闻,0,0,Peter MacKay,was visiting forward operating base wilson,took shelter in an armoured vehicle,neither_name
+X0208,人物行程新闻,0,1,Peter MacKay,took shelter in an armoured vehicle,held a news conference at kandahar air field,neither_name
+X0209,远程联系与转述,0,0,Mushtaq Z. C.,married his wife by telephone,presented a marriage certificate and wedding video,neither_name
+X0218,人物行程新闻,0,0,Íngrid Betancourt,"thanking france for pressuring colombia to ""think of other than military options""",recounted her experiences as a hostage in the colombian jungle,match
+X0218,人物行程新闻,0,1,Íngrid Betancourt,recounted her experiences as a hostage in the colombian jungle,condemned the actions of farc,match
+X0218,人物行程新闻,1,0,Nicolas Sarkozy,welcomed betancourt,spoke about betancourt's return,unmatched_actor
+X0218,人物行程新闻,1,1,Nicolas Sarkozy,spoke about betancourt's return,pledged to keep working to free hostages,unmatched_actor
+X0220,人物行程新闻,0,0,Seth Moulton and Peter Meijer,made an unannounced visit to an airport,talking with commanders on the ground,unmatched_actor
+X0220,人物行程新闻,0,1,Seth Moulton and Peter Meijer,talking with commanders on the ground,issued a statement on the visit and evacuation,unmatched_actor
+X0220,人物行程新闻,4,0,Joe Biden,had announced plans to withdraw from afghanistan by september 11,confirmed the august 31 deadline,neither_name
+X0226,人物行程新闻,0,0,Victoria,met each other,exchanged wedding vows,neither_name
+X0226,人物行程新闻,0,1,Victoria,exchanged wedding vows,headed a fast-paced procession through central stockholm on a horse-drawn carriage,neither_name
+X0226,人物行程新闻,0,2,Victoria,headed a fast-paced procession through central stockholm on a horse-drawn carriage,continued the royal procession by barge,neither_name
+X0226,人物行程新闻,0,3,Victoria,continued the royal procession by barge,attended the wedding banquet,neither_name
+X0226,人物行程新闻,1,0,Daniel Westling,met each other,underwent transplant surgery for a congenital kidney disorder,neither_name
+X0226,人物行程新闻,1,1,Daniel Westling,underwent transplant surgery for a congenital kidney disorder,underwent years of training to prepare for his new role in the royal family,neither_name
+X0226,人物行程新闻,1,2,Daniel Westling,underwent years of training to prepare for his new role in the royal family,exchanged wedding vows,neither_name
+X0226,人物行程新闻,1,3,Daniel Westling,exchanged wedding vows,headed a fast-paced procession through central stockholm on a horse-drawn carriage,neither_name
+X0226,人物行程新闻,1,4,Daniel Westling,headed a fast-paced procession through central stockholm on a horse-drawn carriage,continued the royal procession by barge,neither_name
+X0226,人物行程新闻,1,5,Daniel Westling,continued the royal procession by barge,attended the wedding banquet,neither_name
+X0227,人物行程新闻,0,0,Clotilde Reiss,taught in isfahan,had attended a protest regarding the country's elections,neither_name
+X0227,人物行程新闻,0,1,Clotilde Reiss,had attended a protest regarding the country's elections,pleaded not guilty,neither_name
+X0227,人物行程新闻,0,2,Clotilde Reiss,pleaded not guilty,held a meeting,neither_name
+X0227,人物行程新闻,2,0,Nicolas Sarkozy,held a meeting,"released a statement thanking the presidents of brazil, senegal, and syria for aiding in reiss' return",neither_name
+X0232,远程联系与转述,0,0,AB de Villiers,featuring in a test match against england,scored 149 runs from 44 balls,one_name
+X0232,远程联系与转述,0,1,AB de Villiers,scored 149 runs from 44 balls,scored a test century against australia,one_name
+X0232,远程联系与转述,0,2,AB de Villiers,scored a test century against australia,finished his indian premier league season with royal challengers bangalore,neither_name
+X0232,远程联系与转述,0,3,AB de Villiers,finished his indian premier league season with royal challengers bangalore,announced his retirement from international cricket,one_name
+X0233,个人游记,0,0,I,biked in the mountains,paid him a hefty bonus,neither_name
+X0233,个人游记,0,1,I,paid him a hefty bonus,climbing up three very steep passes,neither_name
+X0233,个人游记,0,2,I,climbing up three very steep passes,met a guy going the other way with a heavy expedition bike,neither_name
+X0233,个人游记,0,3,I,met a guy going the other way with a heavy expedition bike,bought a ferry ticket online from melilla,one_name
+X0233,个人游记,0,4,I,bought a ferry ticket online from melilla,bought another ferry ticket to almería,one_name
+X0233,个人游记,0,5,I,bought another ferry ticket to almería,bought a ticket to algeria,one_name
+X0233,个人游记,0,6,I,bought a ticket to algeria,waited two days for the departure,match
+X0233,个人游记,0,7,I,waited two days for the departure,checking in down in the harbor,one_name
+X0233,个人游记,0,8,I,checking in down in the harbor,biked to paris,neither_name
+X0235,个人游记,0,0,I,exchanged my compulsory $75 per day for my 5-day stay and gotten the local currency at the official paltry exchange rate,bought several cohiba cigars at the hotel,neither_name
+X0235,个人游记,0,1,I,bought several cohiba cigars at the hotel,go for a walk near the hotel,one_name
+X0235,个人游记,0,2,I,go for a walk near the hotel,smoking one of those cigars,one_name
+X0235,个人游记,0,3,I,smoking one of those cigars,drinking a cuba libre,neither_name
+X0235,个人游记,0,4,I,drinking a cuba libre,walk around the area,neither_name
+X0235,个人游记,0,5,I,walk around the area,"order a few shots of añeho 7-year-old havana club rum, light up a cohiba, and enjoy the sounds",neither_name
+X0246,个人游记,0,0,I,tried yak meat,tried suckling pig,neither_name
+X0246,个人游记,0,1,I,tried suckling pig,try stewed goat,one_name
+X0246,个人游记,0,2,I,try stewed goat,tried mushrooms in a hot pot and stir fried,one_name
+X0246,个人游记,0,3,I,tried mushrooms in a hot pot and stir fried,rode a horse up a narrow trail,neither_name
+X0246,个人游记,0,4,I,rode a horse up a narrow trail,see a picturesque pond and streams,neither_name
+X0246,个人游记,0,5,I,see a picturesque pond and streams,take a leak in the bushes,neither_name
+X0246,个人游记,0,6,I,take a leak in the bushes,rode another horse,neither_name
+X0246,个人游记,0,7,I,rode another horse,walk the other half of the trip down the mountain,neither_name
+X0246,个人游记,0,8,I,walk the other half of the trip down the mountain,made a pit stop,neither_name
+X0246,个人游记,0,9,I,made a pit stop,watched the boat boarding,neither_name
+X0246,个人游记,1,0,Local traders,sell some staples,pose with gussied up goats and mountain dress,unmatched_actor
+X0247,行程与活动预告,0,0,Pope Benedict XVI,visited angola and cameroon,commented on condoms and anti-aids efforts,valid_empty
+X0258,人物行程新闻,0,0,Jonathan Howard,began his run across the second-largest country in the world,met monday at a charity barbecue,neither_name
+X0258,人物行程新闻,0,1,Jonathan Howard,met monday at a charity barbecue,addressed the gathering about autism,neither_name
+X0258,人物行程新闻,1,0,Art Eggleton,welcomed terry fox to the city,met monday at a charity barbecue,neither_name
+X0258,人物行程新闻,1,1,Art Eggleton,met monday at a charity barbecue,praised howard's fundraising efforts,neither_name
+X0264,个人游记,0,0,I,ate at the brazilian churrascaria,had a working dinner,neither_name
+X0264,个人游记,0,1,I,had a working dinner,met the national science foundation staff,neither_name
+X0264,个人游记,0,2,I,met the national science foundation staff,had lunch with the embassy staff,neither_name
+X0264,个人游记,0,3,I,had lunch with the embassy staff,meeting some old cronies and a few new ones,neither_name
+X0264,个人游记,0,4,I,meeting some old cronies and a few new ones,attended the gala outdoor banquet,one_name
+X0264,个人游记,0,5,I,attended the gala outdoor banquet,had a glass of argentinian malbec,one_name
+X0264,个人游记,0,6,I,had a glass of argentinian malbec,read the china daily,neither_name
+X0264,个人游记,0,7,I,read the china daily,had dinner with the mongolia group,neither_name
+X0264,个人游记,0,8,I,had dinner with the mongolia group,checked in for the flight,neither_name
+X0264,个人游记,0,9,I,checked in for the flight,had coffee and breakfast,neither_name
+X0276,个人游记,0,0,I,biked the spanish side of the pyrenees,did a few days biking on the western parts the french side of this mountain range,neither_name
+X0276,个人游记,0,1,I,did a few days biking on the western parts the french side of this mountain range,biking from kassel to perpignan,neither_name
+X0276,个人游记,0,2,I,biking from kassel to perpignan,found various lists of passes on the net and mapped them out,neither_name
+X0276,个人游记,0,3,I,found various lists of passes on the net and mapped them out,take on the french pyrenees,neither_name
+X0276,个人游记,0,4,I,take on the french pyrenees,met race participants twice,neither_name
+X0276,个人游记,0,5,I,met race participants twice,biked up col du tourmalet,neither_name
+X0276,个人游记,0,6,I,biked up col du tourmalet,stopped to take photographs,neither_name
+X0276,个人游记,0,7,I,stopped to take photographs,climbed over cold du soulor,neither_name
+X0276,个人游记,0,8,I,climbed over cold du soulor,viewed the road to col d’aubisque,neither_name
+X0276,个人游记,0,9,I,viewed the road to col d’aubisque,cycled down col de marie blanque,neither_name
+X0280,个人游记,0,0,I,ate lamb,drove around and watched wild game,neither_name
+X0280,个人游记,0,1,I,drove around and watched wild game,tried kudu carpaccio,neither_name
+X0280,个人游记,0,2,I,tried kudu carpaccio,had the second-best lamb there,neither_name
+X0280,个人游记,0,3,I,had the second-best lamb there,held a meeting,neither_name
+X0280,个人游记,0,4,I,held a meeting,rent an suv at the airport,neither_name
+X0280,个人游记,0,5,I,rent an suv at the airport,stay at the marina in a refurbished prison,neither_name
+X0280,个人游记,0,6,I,stay at the marina in a refurbished prison,hike around on top,one_name
+X0280,个人游记,0,7,I,hike around on top,visited the botanical garden,one_name
+X0280,个人游记,0,8,I,visited the botanical garden,stop at the boulders state park,neither_name
+X0280,个人游记,0,9,I,stop at the boulders state park,visited the cape of good hope,neither_name
+X0280,个人游记,0,10,I,visited the cape of good hope,viewed wildlife and coastal scenery,neither_name
+X0280,个人游记,0,11,I,viewed wildlife and coastal scenery,stop at a beach,neither_name
+X0280,个人游记,2,0,Raed Sharif,held a meeting,rent an suv at the airport,neither_name
+X0280,个人游记,2,1,Raed Sharif,rent an suv at the airport,stay at the marina in a refurbished prison,neither_name
+X0280,个人游记,2,2,Raed Sharif,stay at the marina in a refurbished prison,hike around on top,one_name
+X0280,个人游记,2,3,Raed Sharif,hike around on top,visited the botanical garden,one_name
+X0280,个人游记,2,4,Raed Sharif,visited the botanical garden,stop at the boulders state park,neither_name
+X0280,个人游记,2,5,Raed Sharif,stop at the boulders state park,visited the cape of good hope,neither_name
+X0280,个人游记,2,6,Raed Sharif,visited the cape of good hope,viewed wildlife and coastal scenery,neither_name
+X0280,个人游记,2,7,Raed Sharif,viewed wildlife and coastal scenery,stop at a beach,neither_name
+X0280,个人游记,3,0,Amy Franklin,held a meeting,rent an suv at the airport,neither_name
+X0280,个人游记,3,1,Amy Franklin,rent an suv at the airport,stay at the marina in a refurbished prison,neither_name
+X0280,个人游记,3,2,Amy Franklin,stay at the marina in a refurbished prison,hike around on top,one_name
+X0280,个人游记,3,3,Amy Franklin,hike around on top,visited the botanical garden,one_name
+X0280,个人游记,3,4,Amy Franklin,visited the botanical garden,stop at the boulders state park,neither_name
+X0280,个人游记,3,5,Amy Franklin,stop at the boulders state park,visited the cape of good hope,neither_name
+X0280,个人游记,3,6,Amy Franklin,visited the cape of good hope,viewed wildlife and coastal scenery,neither_name
+X0280,个人游记,3,7,Amy Franklin,viewed wildlife and coastal scenery,stop at a beach,neither_name
+X0281,人物行程新闻,0,0,Pope Benedict XVI,visited ground zero,prayed silently for the victims of the september 11 attacks,invalid
+X0281,人物行程新闻,0,1,Pope Benedict XVI,prayed silently for the victims of the september 11 attacks,spoke a prayer for peace,invalid
+X0281,人物行程新闻,0,2,Pope Benedict XVI,spoke a prayer for peace,met with family members of 16 of the victims and also with four of the rescue workers,invalid
+X0281,人物行程新闻,0,3,Pope Benedict XVI,met with family members of 16 of the victims and also with four of the rescue workers,held mass,invalid
+X0281,人物行程新闻,0,4,Pope Benedict XVI,held mass,gave a homily on freedom,invalid
+X0281,人物行程新闻,0,5,Pope Benedict XVI,gave a homily on freedom,attended the farewell ceremony,invalid
+X0281,人物行程新闻,0,6,Pope Benedict XVI,attended the farewell ceremony,gave farewell remarks,invalid
+X0281,人物行程新闻,1,0,Cardinal Edward Egan,accompanied the pope at ground zero,introduced the pope,invalid
+X0281,人物行程新闻,4,0,Dick Cheney,joined the pope for the farewell ceremony,gave a farewell speech,invalid
+X0284,行程与活动预告,0,0,George W. Bush,met with the three mormon church leaders,gave a speech,neither_name
+X0284,行程与活动预告,3,0,Mitt Romney,headed the 2002 winter olympic games,raised $5.5 million,neither_name
+X0284,行程与活动预告,3,1,Mitt Romney,raised $5.5 million,endorsed mccain,neither_name
+X0300,个人游记,0,0,I,met with officials,walked around the market,neither_name
+X0300,个人游记,0,1,I,walked around the market,"purchased the cloth, a cheap native shirt, a small mask, and a little deux chevaux",neither_name
+X0300,个人游记,0,2,I,"purchased the cloth, a cheap native shirt, a small mask, and a little deux chevaux",gave alfonse money and cigarettes,neither_name
+X0300,个人游记,0,3,I,gave alfonse money and cigarettes,met abdoulaye,neither_name
+X0300,个人游记,0,4,I,met abdoulaye,waited in the ante room,neither_name
+X0300,个人游记,0,5,I,waited in the ante room,met at the hospital,neither_name
+X0300,个人游记,2,0,Abdoulaye,waited in the ante room,met at the hospital,neither_name
+X0302,个人游记,0,0,I,stayed in mendoza,tweaked my bike,one_name
+X0302,个人游记,0,1,I,tweaked my bike,fix a puncture,one_name
+X0302,个人游记,0,2,I,fix a puncture,biked uphill across the andes,neither_name
+X0302,个人游记,0,3,I,biked uphill across the andes,took a break,neither_name
+X0302,个人游记,0,4,I,took a break,took a photo of the highest mountain in the southern and western hemisphere,neither_name
+X0302,个人游记,0,5,I,took a photo of the highest mountain in the southern and western hemisphere,watching soccer on tv and drinking beer,one_name
+X0302,个人游记,0,6,I,watching soccer on tv and drinking beer,cycled downhill,one_name
+X0302,个人游记,0,7,I,cycled downhill,biked on the motorways,one_name
+X0302,个人游记,0,8,I,biked on the motorways,walking around the hill along a small irrigation channel with my bike on my shoulder,one_name
+X0302,个人游记,0,9,I,walking around the hill along a small irrigation channel with my bike on my shoulder,dipped my feet in the pacific ocean,one_name
+X0302,个人游记,1,0,a guy who ran the local breakfast restaurant,offered me to stay in his apartment for the night,watching soccer on tv and drinking beer,unmatched_actor
+X0304,远程联系与转述,0,0,the captors of Alan Johnston,kidnapped alan johnston,released a video,valid_empty
+X0306,远程联系与转述,0,0,Steve MacLean,started their six-hour spacewalk,answered harper's questions over the phone,one_name
+X0306,远程联系与转述,0,1,Steve MacLean,answered harper's questions over the phone,discussed time aboard the shuttle,neither_name
+X0308,人物行程新闻,0,0,Pope Benedict XVI,prayed for greater freedom for cubans,met with cuban leaders,one_name
+X0308,人物行程新闻,0,1,Pope Benedict XVI,met with cuban leaders,celebrating mass in havana,neither_name
+X0308,人物行程新闻,0,2,Pope Benedict XVI,celebrating mass in havana,spoke before a large audience,one_name
+X0308,人物行程新闻,0,3,Pope Benedict XVI,spoke before a large audience,discussed the evolution of the catholic church,one_name
+X0309,人物行程新闻,0,0,Molly Schaus,played for the us women's ice hockey team,attended a celebration,one_name
+X0309,人物行程新闻,0,1,Molly Schaus,attended a celebration,addressed and answered questions from students and teachers,one_name
+X0309,人物行程新闻,0,2,Molly Schaus,addressed and answered questions from students and teachers,visited gregory,neither_name
+X0309,人物行程新闻,1,0,A. George Pradel,declared molly schaus day,gave schaus a key to the city,unmatched_actor
+X0310,行程与活动预告,0,0,Pope Benedict XVI,announced a visit to the united kingdom,announced the scotland visit and addressed the bishops,neither_name
+X0310,行程与活动预告,1,0,Cardinal Keith Michael Patrick O'Brien,addressed the pope,welcomed the announcement of the visit,unmatched_actor
+X0311,行程与活动预告,0,0,Alice Ingley,competed at the 2010 youth olympics,competed in the junior world cup and two senior world cups,neither_name
+X0311,行程与活动预告,0,1,Alice Ingley,competed in the junior world cup and two senior world cups,participated at the 2011 university games in china,neither_name
+X0311,行程与活动预告,0,2,Alice Ingley,participated at the 2011 university games in china,participated in the olympic test event,neither_name
+X0311,行程与活动预告,0,3,Alice Ingley,participated in the olympic test event,attended a celtic thunder concert,neither_name
+X0311,行程与活动预告,0,4,Alice Ingley,attended a celtic thunder concert,attending the second day of the national archery championships,one_name
+X0311,行程与活动预告,0,5,Alice Ingley,attending the second day of the national archery championships,gave an interview about her injuries,one_name
+X0319,个人游记,0,0,I,looked at weather forecasts and topographical maps of spain,located the bust of moses de león,both_names_no_edge
+X0319,个人游记,0,1,I,located the bust of moses de león,biked through rolling hills,one_name
+X0319,个人游记,0,2,I,biked through rolling hills,rode up the canyon,neither_name
+X0319,个人游记,0,3,I,rode up the canyon,consulted hotel phone support,neither_name
+X0319,个人游记,0,4,I,consulted hotel phone support,found a hostel,one_name
+X0319,个人游记,0,5,I,found a hostel,chose to bike on the meadows,one_name
+X0319,个人游记,0,6,I,chose to bike on the meadows,rode uphill to the pass,neither_name
+X0319,个人游记,0,7,I,rode uphill to the pass,rode downhill,neither_name
+X0324,远程联系与转述,0,0,Carrie Lam,began her annual policy speech,delivered the speech via video,neither_name
+X0334,人物行程新闻,0,0,The fifteen navy crew,sleeping on piles of blankets,underwent interrogation,neither_name
+X0334,人物行程新闻,0,1,The fifteen navy crew,underwent interrogation,gathered together,neither_name
+X0334,人物行程新闻,0,2,The fifteen navy crew,gathered together,participated in debriefing,neither_name
+X0334,人物行程新闻,0,3,The fifteen navy crew,participated in debriefing,rested at the base,neither_name
+X0336,人物行程新闻,0,0,Ray Zahab,ran across the sahara desert,completed the fastest unaided on-foot trek using the traditional route from hercules inlet on the ronne ice shelf to the south pole,invalid
+X0336,人物行程新闻,0,1,Ray Zahab,completed the fastest unaided on-foot trek using the traditional route from hercules inlet on the ronne ice shelf to the south pole,waiting out a storm,invalid
+X0336,人物行程新闻,0,2,Ray Zahab,waiting out a storm,described the trek and white-out,invalid
+X0336,人物行程新闻,1,0,Richard Weber,"participated in, lead and organized more than 45 arctic expeditions",completed the fastest unaided on-foot trek using the traditional route from hercules inlet on the ronne ice shelf to the south pole,invalid
+X0336,人物行程新闻,1,1,Richard Weber,completed the fastest unaided on-foot trek using the traditional route from hercules inlet on the ronne ice shelf to the south pole,waiting out a storm,invalid
+X0336,人物行程新闻,2,0,Kevin Vallely,completed the fastest unaided on-foot trek using the traditional route from hercules inlet on the ronne ice shelf to the south pole,waiting out a storm,invalid
+X0336,人物行程新闻,2,1,Kevin Vallely,waiting out a storm,discussed the expedition by phone,invalid
+X0343,个人游记,0,0,I,visited palermo,rented a mountain bike,one_name
+X0343,个人游记,0,1,I,rented a mountain bike,cycled up etna,one_name
+X0343,个人游记,0,2,I,cycled up etna,watched etna erupt,neither_name
+X0343,个人游记,0,3,I,watched etna erupt,biked across the rest of sicily,neither_name
+X0343,个人游记,0,4,I,biked across the rest of sicily,revisited palermo,neither_name
+X0350,个人游记,0,0,I,biked around ¾ of the island clockwise,cycled across the island,one_name
+X0350,个人游记,0,1,I,cycled across the island,tested for antibodies,one_name
+X0364,取消、延期或受阻,0,0,Aerosmith,played in front of a crowd,made the announcement about cancelling the tour,neither_name
+X0364,取消、延期或受阻,1,0,Steven Tyler,performed on stage,see his own doctor,neither_name
+X0364,取消、延期或受阻,1,1,Steven Tyler,see his own doctor,released a statement,neither_name
+X0375,个人游记,0,0,my brother,went skiing,underwent minor surgery,neither_name
+X0375,个人游记,0,1,my brother,underwent minor surgery,dumped mom and her friend at an airbnb in paris,one_name
+X0375,个人游记,0,2,my brother,dumped mom and her friend at an airbnb in paris,biked mostly along the excellent euro velo 4 route,one_name
+X0375,个人游记,0,3,my brother,biked mostly along the excellent euro velo 4 route,visited the overlord museum,one_name
+X0375,个人游记,0,4,my brother,visited the overlord museum,had a walk around,one_name
+X0375,个人游记,0,5,my brother,had a walk around,had a decent dinner,neither_name
+X0375,个人游记,0,6,my brother,had a decent dinner,picked up our mom and her friend,neither_name
+X0375,个人游记,1,0,I,suggested he’d join me in biking along the french atlantic coast,dumped mom and her friend at an airbnb in paris,both_names_no_edge
+X0375,个人游记,1,1,I,dumped mom and her friend at an airbnb in paris,biked mostly along the excellent euro velo 4 route,one_name
+X0375,个人游记,1,2,I,biked mostly along the excellent euro velo 4 route,visited the overlord museum,one_name
+X0375,个人游记,1,3,I,visited the overlord museum,had a walk around,one_name
+X0375,个人游记,1,4,I,had a walk around,had a decent dinner,neither_name
+X0375,个人游记,1,5,I,had a decent dinner,picked up our mom and her friend,neither_name
+X0378,个人游记,0,0,I,stayed at the friendship hotel,slept on the flight,invalid
+X0378,个人游记,0,1,I,slept on the flight,eat some decent food,invalid
+X0378,个人游记,0,2,I,eat some decent food,met hui yao,invalid
+X0378,个人游记,0,3,I,met hui yao,looked for the driver with the sedan,invalid
+X0378,个人游记,0,4,I,looked for the driver with the sedan,discuss the open access issue and my presentation,invalid
+X0378,个人游记,0,5,I,discuss the open access issue and my presentation,start to make a list of all the changes in the hotel and in its immediate vicinity,invalid
+X0378,个人游记,0,6,I,start to make a list of all the changes in the hotel and in its immediate vicinity,take a walk outside to loosen up,invalid
+X0378,个人游记,0,7,I,take a walk outside to loosen up,get some cash,invalid
+X0378,个人游记,0,8,I,get some cash,sleep quite well until dawn,invalid
+X0378,个人游记,0,9,I,sleep quite well until dawn,do some editing,invalid
+X0378,个人游记,0,10,I,do some editing,get a buffet breakfast of various sautéed and pickled vegetables,invalid
+X0378,个人游记,0,11,I,get a buffet breakfast of various sautéed and pickled vegetables,do some more work,invalid
+X0378,个人游记,0,12,I,do some more work,took a nap,invalid
+X0378,个人游记,0,13,I,took a nap,do a little more work,invalid
+X0378,个人游记,0,14,I,do a little more work,get a massage,invalid
+X0378,个人游记,0,15,I,get a massage,go out for a walk,invalid
+X0378,个人游记,0,16,I,go out for a walk,buying a supposedly italian shirt,invalid
+X0378,个人游记,1,0,Hui Yao,met the narrator,looked for the driver with the sedan,invalid
+X0378,个人游记,1,1,Hui Yao,looked for the driver with the sedan,discuss the open access issue and my presentation,invalid
+X0389,人物行程新闻,0,0,Hamid Karzai,discussed matters during cameron's time in opposition,held talks in the united states,neither_name
+X0389,人物行程新闻,0,1,Hamid Karzai,held talks in the united states,requested the meeting,neither_name
+X0389,人物行程新闻,0,2,Hamid Karzai,requested the meeting,discussed karzai's us visit and bilateral relations,neither_name
+X0389,人物行程新闻,1,0,David Cameron,discussed matters during cameron's time in opposition,discussed karzai's us visit and bilateral relations,neither_name
+X0389,人物行程新闻,1,1,David Cameron,discussed karzai's us visit and bilateral relations,held further discussions with his defence secretary liam fox along with senior civil servants and service chiefs,neither_name
+X0404,人物行程新闻,0,0,Dick Cheney,made a surprise visit to iraq,met with military commanders and iraqi politicians,one_name
+X0404,人物行程新闻,0,1,Dick Cheney,met with military commanders and iraqi politicians,commented on the recent elections,one_name
+X0404,人物行程新闻,0,2,Dick Cheney,commented on the recent elections,took questions from 30 troops,one_name
+X0407,个人游记,0,0,I,pushed my bike for a km or so,stayed two nights,match
+X0407,个人游记,0,1,I,stayed two nights,had cassata siciliana from grom,both_names_no_edge
+X0407,个人游记,0,2,I,had cassata siciliana from grom,asked a policewoman if there was any café or restaurant nearby,both_names_no_edge
+X0407,个人游记,0,3,I,asked a policewoman if there was any café or restaurant nearby,biked through the hills to santuario di montevergine,one_name
+X0407,个人游记,0,4,I,biked through the hills to santuario di montevergine,settled for another excellent ice cream,one_name
+X0407,个人游记,0,5,I,settled for another excellent ice cream,riding through parco nazionale del cilento,one_name
+X0409,人物行程新闻,0,0,a British passenger,drinking alcohol from a secret stash,hit one of the male stewards,unmatched_actor
+X0409,人物行程新闻,0,1,a British passenger,hit one of the male stewards,struggled with police,unmatched_actor
+X0417,行程与活动预告,0,0,Martti Ahtisaari,founded the crisis management initiative,presided over peace talks,valid_empty
+X0419,人物行程新闻,0,0,Kurmanbek Bakiyev,holding political meetings in towns near teyit,spoke by phone,neither_name
+X0419,人物行程新闻,0,1,Kurmanbek Bakiyev,spoke by phone,"addressing a crowd of 5,000 people",neither_name
+X0419,人物行程新闻,8,0,Roza Otunbayeva,met to discuss support and assistance,spoke by telephone,neither_name
+X0419,人物行程新闻,10,0,Dmitri Medvedev,attending a nuclear summit,addressed a crowd about kyrgyzstan,neither_name
+X0423,行程与活动预告,0,0,Peter Brock,won nine motor racing events,raced in the targa west rally,valid_empty
+X0438,取消、延期或受阻,0,0,Hollman Morris,"called attention to ties between outgoing colombian president alvaro uribe, and right-wing militia groups",covered the release of four colombian security force members,one_name
+X0438,取消、延期或受阻,0,1,Hollman Morris,covered the release of four colombian security force members,applied for a visa,neither_name
+X0438,取消、延期或受阻,0,2,Hollman Morris,applied for a visa,gave an interview about the visa denial,neither_name
+X0439,人物行程新闻,0,0,John McCain,launched a campaign tour across parts of the united states,made a speech on a variety of issues,one_name
+X0439,人物行程新闻,0,1,John McCain,made a speech on a variety of issues,visited edmund pettus bridge,one_name
+X0441,人物行程新闻,1,0,Ehud Olmert,agreed to begin negotiations on the thorniest issues blocking a peace agreement,spoke at the arrival ceremony,neither_name
+X0441,人物行程新闻,1,1,Ehud Olmert,spoke at the arrival ceremony,launched talks,neither_name
+X0441,人物行程新闻,3,0,George W. Bush,spoke of the strong ties between the united states and israel,launched talks,one_name
+X0441,人物行程新闻,3,1,George W. Bush,launched talks,spoke about providing pressure for peace,neither_name
+X0441,人物行程新闻,4,0,Shimon Peres,spoke about the iranian threat,launched talks,neither_name
+X0442,人物行程新闻,0,0,Edison Peña,asked for some of presley's music,entertained his fellow miners by singing presley's songs,one_name
+X0442,人物行程新闻,0,1,Edison Peña,entertained his fellow miners by singing presley's songs,saluted the runners from a stage in staten island,neither_name
+X0442,人物行程新闻,0,2,Edison Peña,saluted the runners from a stage in staten island,participated on sunday in the 41st annual new york city marathon,neither_name
+X0459,人物行程新闻,0,0,Angela Merkel,held a ceremonial meeting at compiegne in northern france,commemorated the occasion with a plaque at the site,neither_name
+X0459,人物行程新闻,0,1,Angela Merkel,commemorated the occasion with a plaque at the site,signed a vistors' book in a railway carriage,neither_name
+X0459,人物行程新闻,1,0,Emmanuel Macron,held a ceremonial meeting at compiegne in northern france,commemorated the occasion with a plaque at the site,neither_name
+X0459,人物行程新闻,1,1,Emmanuel Macron,commemorated the occasion with a plaque at the site,signed a vistors' book in a railway carriage,neither_name
+X0470,人物行程新闻,0,0,Jessica Watson,announced her intention to sail solo around the world,sail around the world unassisted and alone,neither_name
+X0472,人物行程新闻,0,0,Julie Bishop,visited the australian nuclear science and technology organisation in lucas heights,received a report on the economics and safety of a nuclear power industry in australia,neither_name
+X0472,人物行程新闻,0,1,Julie Bishop,received a report on the economics and safety of a nuclear power industry in australia,spoke on the report,neither_name
+X0474,人物行程新闻,0,0,Stephen Hawking,visited israel and palestine,met with teenage scientists,one_name
+X0474,人物行程新闻,0,1,Stephen Hawking,met with teenage scientists,met in israel,one_name
+X0474,人物行程新闻,0,2,Stephen Hawking,met in israel,met other amyotrophic lateral sclerosis (als) patients,neither_name
+X0474,人物行程新闻,0,3,Stephen Hawking,met other amyotrophic lateral sclerosis (als) patients,visited the jewish/arab joint village of neve shalom/wāĥat as-salām,one_name
+X0474,人物行程新闻,0,4,Stephen Hawking,visited the jewish/arab joint village of neve shalom/wāĥat as-salām,visited tel aviv university,match
+X0474,人物行程新闻,0,5,Stephen Hawking,visited tel aviv university,visited weizmann institute of science,one_name
+X0474,人物行程新闻,0,6,Stephen Hawking,visited weizmann institute of science,visited the birzeit university in ramallah,neither_name
+X0474,人物行程新闻,0,7,Stephen Hawking,visited the birzeit university in ramallah,"gave a public lecture to over 1,000 people",one_name
+X0477,远程联系与转述,2,0,10 soldiers,rehearsed their actions on camera,participated in the video teleconference,unmatched_actor
+X0477,远程联系与转述,3,0,Gregg Murphy,helped coordinate election preparations,answered a question about the constitutional referendum,unmatched_actor
+X0477,远程联系与转述,5,0,Ron Long,participated in the interview,denied that it was scripted on his blog,unmatched_actor
+X0478,个人游记,0,0,I,visited a monkey farm,picked her up at the san jose airport,one_name
+X0478,个人游记,0,1,I,picked her up at the san jose airport,stayed at a resort for two days,one_name
+X0478,个人游记,0,2,I,stayed at a resort for two days,climbing to and from a waterfall,one_name
+X0478,个人游记,0,3,I,climbing to and from a waterfall,swam at the waterfall,one_name
+X0478,个人游记,0,4,I,swam at the waterfall,visited an indian tourist outpost,neither_name
+X0478,个人游记,0,5,I,visited an indian tourist outpost,bought a mask,one_name
+X0478,个人游记,0,6,I,bought a mask,climbed part of the way to the volcano,match
+X0478,个人游记,0,7,I,climbed part of the way to the volcano,went to some excellent local hot springs,match
+X0478,个人游记,0,8,I,went to some excellent local hot springs,had dinner at an italian restaurant,one_name
+X0478,个人游记,0,9,I,had dinner at an italian restaurant,swimming in the ocean upon arrival,neither_name
+X0478,个人游记,0,10,I,swimming in the ocean upon arrival,dined at a restaurant in jaco,neither_name
+X0478,个人游记,0,11,I,dined at a restaurant in jaco,"went on a local 3-hour, but very steep, tour of about a dozen waterfalls",neither_name
+X0478,个人游记,0,12,I,"went on a local 3-hour, but very steep, tour of about a dozen waterfalls",saw a beautiful sunset while having dinner,neither_name
+X0478,个人游记,0,13,I,saw a beautiful sunset while having dinner,checked out of my airbnb,one_name
+X0478,个人游记,0,14,I,checked out of my airbnb,stayed at the crowne plaza again,one_name
+X0478,个人游记,0,15,I,stayed at the crowne plaza again,walked around the center of town,one_name
+X0478,个人游记,0,16,I,walked around the center of town,watched the first championship nfl game,one_name
+X0478,个人游记,0,17,I,watched the first championship nfl game,had dinner at the grano de oro restaurant,neither_name
+X0478,个人游记,1,0,Meimei,stayed at a resort for two days,climbing to and from a waterfall,one_name
+X0478,个人游记,1,1,Meimei,climbing to and from a waterfall,swam at the waterfall,one_name
+X0478,个人游记,1,2,Meimei,swam at the waterfall,visited an indian tourist outpost,neither_name
+X0478,个人游记,1,3,Meimei,visited an indian tourist outpost,climbed part of the way to the volcano,one_name
+X0478,个人游记,1,4,Meimei,climbed part of the way to the volcano,went to some excellent local hot springs,match
+X0478,个人游记,1,5,Meimei,went to some excellent local hot springs,had dinner at an italian restaurant,one_name
+X0478,个人游记,1,6,Meimei,had dinner at an italian restaurant,swimming in the ocean upon arrival,neither_name
+X0478,个人游记,1,7,Meimei,swimming in the ocean upon arrival,dined at a restaurant in jaco,neither_name
+X0478,个人游记,1,8,Meimei,dined at a restaurant in jaco,"went on a local 3-hour, but very steep, tour of about a dozen waterfalls",neither_name
+X0478,个人游记,1,9,Meimei,"went on a local 3-hour, but very steep, tour of about a dozen waterfalls",saw a beautiful sunset while having dinner,one_name
+X0478,个人游记,1,10,Meimei,saw a beautiful sunset while having dinner,stayed at the crowne plaza again,one_name
+X0478,个人游记,1,11,Meimei,stayed at the crowne plaza again,walked around the center of town,one_name
+X0478,个人游记,1,12,Meimei,walked around the center of town,won some money in the hotel casino,match
+X0478,个人游记,1,13,Meimei,won some money in the hotel casino,had dinner at the grano de oro restaurant,one_name
+X0485,个人游记,0,0,I,checked my collar bone,stayed two nights exploring the area around the meteora monasteries,one_name
+X0485,个人游记,0,1,I,stayed two nights exploring the area around the meteora monasteries,charged my phone,one_name
+X0485,个人游记,0,2,I,charged my phone,stopped at cafes for a short rest,one_name
+X0485,个人游记,0,3,I,stopped at cafes for a short rest,visited the famous thermopylae site,one_name
+X0485,个人游记,0,4,I,visited the famous thermopylae site,took a shower,neither_name
+X0485,个人游记,0,5,I,took a shower,fell asleep for an hour on my bed,one_name
+X0485,个人游记,0,6,I,fell asleep for an hour on my bed,explored the impressive ruins and the museum,match
+X0488,人物行程新闻,0,0,Wang Yi,visiting pakistan,made comments about kashmir at the organisation of islamic cooperation summit,neither_name
+X0488,人物行程新闻,0,1,Wang Yi,made comments about kashmir at the organisation of islamic cooperation summit,visiting pakistan and afghanistan,neither_name
+X0488,人物行程新闻,0,2,Wang Yi,visiting pakistan and afghanistan,attended bilateral talks with indian external affairs minister subrahmanyam jaishankar and national security advisor ajit doval,one_name
+X0496,远程联系与转述,0,0,Sam Mason,called up a taxi firm to arrange a booking for her 14-year-old daughter,called back to complain,match
+X0502,个人游记,0,0,I,had a colonoscopy,listened to a lesson on the radio,neither_name
+X0502,个人游记,0,1,I,listened to a lesson on the radio,visited a mining town,neither_name
+X0502,个人游记,0,2,I,visited a mining town,do some exploring,neither_name
+X0502,个人游记,0,3,I,do some exploring,use the atm,neither_name
+X0502,个人游记,0,4,I,use the atm,check-in with the private air company for my sightseeing flight along the skeleton coast,neither_name
+X0502,个人游记,0,5,I,check-in with the private air company for my sightseeing flight along the skeleton coast,find restaurants,neither_name
+X0502,个人游记,0,6,I,find restaurants,had a glass of bubbly,neither_name
+X0502,个人游记,0,7,I,had a glass of bubbly,had a fabulous meal,one_name
+X0502,个人游记,0,8,I,had a fabulous meal,accessed my medical email through alex,one_name
+X0502,个人游记,0,9,I,accessed my medical email through alex,slept in,one_name
+X0502,个人游记,0,10,I,slept in,got ready for the sightseeing flight,one_name
+X0502,个人游记,0,11,I,got ready for the sightseeing flight,took it easy,neither_name
+X0502,个人游记,0,12,I,took it easy,went to a museum of crystals and namibian jewelry,one_name
+X0502,个人游记,0,13,I,went to a museum of crystals and namibian jewelry,went to the seafood restaurant for a reprise,one_name
+X0508,行程与活动预告,0,0,Queen Elizabeth II,welcomed president and mrs. bush,paid tribute to the 'special relationship' between the united kingdom and the united states,valid_empty
+X0508,行程与活动预告,0,1,Queen Elizabeth II,paid tribute to the 'special relationship' between the united kingdom and the united states,delivered the speech from the throne,valid_empty
+X0510,个人游记,0,0,I,"eat with irina and her husband, sergei",watch mexico beat south africa,one_name
+X0510,个人游记,0,1,I,watch mexico beat south africa,give one talk on open knowledge environments in publicly-funded research,one_name
+X0510,个人游记,0,2,I,give one talk on open knowledge environments in publicly-funded research,gave another talk on government information policy,one_name
+X0510,个人游记,0,3,I,gave another talk on government information policy,attended student presentations and discussions,neither_name
+X0510,个人游记,0,4,I,attended student presentations and discussions,talking with a student from kasnoyarsk,neither_name
+X0510,个人游记,0,5,I,talking with a student from kasnoyarsk,critiqued tatyana's article,neither_name
+X0521,人物行程新闻,0,0,The Dalai Lama,visited taiwan,visited a tibetan monastery,one_name
+X0524,人物行程新闻,0,0,Giorgio Napolitano,met president john kufuor,"paid a courtesy call on the speaker, ebenezer sekyi-hughes",match
+X0524,人物行程新闻,0,1,Giorgio Napolitano,"paid a courtesy call on the speaker, ebenezer sekyi-hughes",visited the kwame nkrumah mausoleum in accra,one_name
+X0524,人物行程新闻,0,2,Giorgio Napolitano,visited the kwame nkrumah mausoleum in accra,inspected work on the ohene djan sports stadium,one_name
+X0524,人物行程新闻,0,3,Giorgio Napolitano,inspected work on the ohene djan sports stadium,visited the kofi annan international peacekeeping training centre near accra,one_name
+X0524,人物行程新闻,0,4,Giorgio Napolitano,visited the kofi annan international peacekeeping training centre near accra,attended a state banquet as guest of honour,neither_name
+X0549,人物行程新闻,0,0,Alexander Rybak,competed in the eurovision song contest,invited everyone via state television to the airport for his trip home,one_name
+X0549,人物行程新闻,1,0,Jens Stoltenberg,"gave a speech, giving warm greetings in both spanish and norwegian",placed a wreath commemorating fallen norwegian sailors,one_name
+X0549,人物行程新闻,6,0,Crown Prince Haakon,greeted children in asker,toured the oslo ward of grünerløkka,match
+X0549,人物行程新闻,7,0,Crown Princess Mette-Marit,greeted children in asker,toured the oslo ward of grünerløkka,unmatched_actor
+X0556,人物行程新闻,0,0,Michelle Bachelet,participated in a foundation stone ceremony for the new regional hospital of rancagua,participated in the inauguration of the cahuil-bucalemu-boyeruca roadway,one_name
+X0556,人物行程新闻,0,1,Michelle Bachelet,participated in the inauguration of the cahuil-bucalemu-boyeruca roadway,officially inaugurated the cultural centre agustín ross,neither_name
+X0568,人物行程新闻,0,0,Andrey Scherbakov,wandering around the territory of the airport,bypass security at the perm city airport to hide in the plane,one_name
+X0568,人物行程新闻,0,1,Andrey Scherbakov,bypass security at the perm city airport to hide in the plane,fell asleep during his examination of the stowaway of the plane,one_name
+X0568,人物行程新闻,0,2,Andrey Scherbakov,fell asleep during his examination of the stowaway of the plane,woke up,one_name
+X0568,人物行程新闻,0,3,Andrey Scherbakov,woke up,told the police that he had run away from his family,one_name
+X0568,人物行程新闻,1,0,Airport workers,found the boy,took the boy to hospital,unmatched_actor
+X0570,取消、延期或受阻,0,0,Jermaine Jackson,organised the concert,spoke personally to artists and performers,neither_name
+X0570,取消、延期或受阻,0,1,Jermaine Jackson,spoke personally to artists and performers,announced the change of concert date,neither_name
+X0572,人物行程新闻,0,0,George W. Bush,met with president yayi boni,participated in a joint press conference,one_name
+X0572,人物行程新闻,1,0,Yayi Boni,discussed diversifying benin's economy away from its dependence on cotton,participated in a joint press conference,one_name
+X0582,行程与活动预告,0,0,Samantha Stosur,beat schiavone,beat schiavone in osaka,valid_empty
+X0582,行程与活动预告,0,1,Samantha Stosur,beat schiavone in osaka,easily defeated jelena jankovic,valid_empty
+X0582,行程与活动预告,1,0,Francesca Schiavone,played stosur,played stosur again,valid_empty
+X0582,行程与活动预告,1,1,Francesca Schiavone,played stosur again,played elena dementieva,valid_empty
+X0582,行程与活动预告,4,0,Robin Soderling,defeated nadal in the french open,defeated swiss player roger federer in a quarterfinal match of the french open,valid_empty
+X0582,行程与活动预告,4,1,Robin Soderling,defeated swiss player roger federer in a quarterfinal match of the french open,defeated czech player tomas berdych,valid_empty
+X0582,行程与活动预告,5,0,Rafael Nadal,played soderling,beat austria's jurgen melzer,valid_empty
+X0591,个人游记,0,0,I,visited the tatras mountains,biking through slovakia,one_name
+X0591,个人游记,0,1,I,biking through slovakia,biking east to vatra dornei,both_names_no_edge
+X0591,个人游记,0,2,I,biking east to vatra dornei,continued biking with my mosso bike,one_name
+X0591,个人游记,0,3,I,continued biking with my mosso bike,rested a full day,one_name
+X0591,个人游记,0,4,I,rested a full day,replaced my 23 mm wide tires for 28 mm,one_name
+X0591,个人游记,0,5,I,replaced my 23 mm wide tires for 28 mm,biked over the transfăgărășan pass,one_name
+X0591,个人游记,0,6,I,biked over the transfăgărășan pass,biked along the lotru river,one_name
+X0591,个人游记,0,7,I,biked along the lotru river,biking through mud and gravel,neither_name
+X0591,个人游记,0,8,I,biking through mud and gravel,dipped my feet in the water,one_name
+X0601,人物行程新闻,0,0,Joe Biden,made a visit to the republic of georgia,met with president saakashvili to discuss georgia's situation,one_name
+X0601,人物行程新闻,1,0,Mikheil Saakashvili,requested biden's visit,met with biden to discuss georgia's situation,unmatched_actor
+X0611,远程联系与转述,1,0,Evo Morales,took the call from the voice imitator,spoke to jose rodriguez zapatero,neither_name
+X0635,人物行程新闻,0,0,Benyam Mohammed,engaged in a hunger strike as a protest,met with his lawyers,neither_name
+X0635,人物行程新闻,0,1,Benyam Mohammed,met with his lawyers,being debriefed by british security officials,neither_name
+X0635,人物行程新闻,1,0,His lawyers,initiated legal proceedings through the united kingdom's justice system,met with mohammed,unmatched_actor
+X0642,个人游记,0,0,I,visited the lao-she tea house,stayed in the jade palace hotel,neither_name
+X0642,个人游记,0,1,I,stayed in the jade palace hotel,spent time online,neither_name
+X0642,个人游记,0,2,I,spent time online,"ordering a very dry beefeater martini, straight up, with olives",neither_name
+X0642,个人游记,0,3,I,"ordering a very dry beefeater martini, straight up, with olives",tried frog fat with crab roe,neither_name
+X0642,个人游记,0,4,I,tried frog fat with crab roe,"have a variety of pickled vegetables, including a mild form of kimchee, and stir-fried greens, and fruit",neither_name
+X0642,个人游记,0,5,I,"have a variety of pickled vegetables, including a mild form of kimchee, and stir-fried greens, and fruit",eat two times each in the hotel’s japanese sushi and traditional chinese restaurants,one_name
+X0642,个人游记,0,6,I,eat two times each in the hotel’s japanese sushi and traditional chinese restaurants,hotpot lunch,one_name
+X0642,个人游记,0,7,I,hotpot lunch,peking duck dinner,neither_name
+X0642,个人游记,0,8,I,peking duck dinner,sichuan lunch,neither_name
+X0642,个人游记,0,9,I,sichuan lunch,go on two big shopping excursions,one_name
+X0642,个人游记,0,10,I,go on two big shopping excursions,get several lessons in formal tea service,one_name
+X0642,个人游记,0,11,I,get several lessons in formal tea service,buy some lichi nut tea and tea cups,neither_name
+X0642,个人游记,0,12,I,buy some lichi nut tea and tea cups,buy some very nice gifts,one_name
+X0643,个人游记,0,0,I,climbed col d’allos by bike,climbed col de la croix de fer,one_name
+X0643,个人游记,0,1,I,climbed col de la croix de fer,took a day of rest,one_name
+X0643,个人游记,0,2,I,took a day of rest,visited a local nightclub,neither_name
+X0643,个人游记,0,3,I,visited a local nightclub,biked east into switzerland and then south,neither_name
+X0648,个人游记,0,0,I,had a spanish white wine from the pyrenees,made the reservation for dinner,one_name
+X0648,个人游记,0,1,I,made the reservation for dinner,had one of their original cocktails,one_name
+X0648,个人游记,0,2,I,had one of their original cocktails,told the bartender how to make the vermouth and campari drink that my grandfather invented,neither_name
+X0648,个人游记,0,3,I,told the bartender how to make the vermouth and campari drink that my grandfather invented,tried the vermouth and campari drink,neither_name
+X0648,个人游记,0,4,I,tried the vermouth and campari drink,"went to dinner, which was the prix fixe winter menu of 4 + 1 courses and wine pairings",neither_name
+X0648,个人游记,1,0,the bartender,made the vermouth and campari drink,tried the vermouth and campari drink,neither_name
+X0648,个人游记,2,0,the sommelier,described the greek wine,suggested an australian shiraz,neither_name
+X0652,事故调查报告,0,0,The train operator,started the door closure sequence,checking the platform camera views displayed in his cab,valid_empty
+X0652,事故调查报告,0,1,The train operator,checking the platform camera views displayed in his cab,applied the train brakes,valid_empty
+X0675,事故调查报告,0,0,the crew of fishing vessel Arcturus,raised the alarm,starting to recover migrants from the water,valid_empty
+X0681,事故调查报告,0,0,the driver,dealing with a fault that had occurred on the locomotive,applied the locomotive’s brakes,valid_empty
+X0692,事故调查报告,0,0,The skipper and crew,gone to bed in the accommodation,donned lifejackets,unmatched_actor
+X0695,事故调查报告,0,0,the signaller,routed a train,authorised track workers to go onto a line,valid_empty
+X0703,事故调查报告,0,0,the officer of the watch,watching videos on his mobile phone,chose a route to regain the navigational plan,one_name
+X0703,事故调查报告,0,1,the officer of the watch,chose a route to regain the navigational plan,responded to two radio calls from shore authorities warning of the danger ahead,neither_name
+X0707,事故调查报告,2,0,the signaller,took the first driver's call,gave both trains permission to continue,valid_empty
+X0754,事故调查报告,0,0,the driver,isolate safety systems relating to the doors,performed further checks,valid_empty
+X0763,事故调查报告,0,0,the signaller,opened redcar level crossing to road traffic,handled a telephone call,valid_empty
+X0763,事故调查报告,0,1,the signaller,handled a telephone call,authorised the train to pass the signal at danger,valid_empty
+X0780,事故调查报告,0,0,the train operator,initiated the train’s departure,applied the brakes,valid_empty
+X0789,事故调查报告,0,0,the signaller at Greenford,kept the signal at the junction at danger,contacted marylebone signal box,valid_empty
+X0789,事故调查报告,2,0,the driver,prepared the train for departure from paddington,received the emergency radio message,valid_empty
+X0814,事故调查报告,1,0,a local sailing instructor,acting as crewman,swim clear,neither_name
+X0846,事故调查报告,1,0,the signaller,called the double-ended set of points to be in a position for the route along the main line,clear the protecting signal,valid_empty
+X0864,事故调查报告,0,0,the track worker,carrying out telecommunications cable testing,welfare break,one_name
+X0864,事故调查报告,1,0,the driver,sounded the train’s horn and then made an emergency brake application,reported the incident to the signaller,match
+X0895,事故调查报告,0,0,The driver of the second train,applied the brake,contacted the signaller to inform him of the accident and request the evacuation of passengers,unmatched_actor
+X0895,事故调查报告,2,0,The guards,checked on their passengers to confirm that there were no casualties,made regular announcements to keep passengers informed,unmatched_actor
+X0908,事故调查报告,0,0,The track worker,slept in his car,looked for a rail defect,neither_name
+X0908,事故调查报告,2,0,the train driver,making an emergency stop,reported the incident,neither_name
+X0935,事故调查报告,0,0,the lookout,acting in the role of lookout,acknowledged the warning and moved to the nominated place of safety,one_name
+X0935,事故调查报告,1,0,tester,carrying out ultrasonic inspection of two sets of points,acknowledged the warning and moved to the nominated place of safety,one_name
+X0941,事故调查报告,0,0,a deckhand,received first aid,underwent surgery,neither_name
+X0941,事故调查报告,0,1,a deckhand,underwent surgery,received further surgery and treatment,neither_name
+X0960,事故调查报告,1,0,the master,confirming no water ingress into the hull,used arrow’s engines and bow thruster to refloat the vessel,one_name
+X0980,事故调查报告,0,0,The van driver,received directions,pressed the button to operate the gates,valid_empty
+X0984,事故调查报告,1,0,A concerned relative,searched for and found saint peter unmanned,contacted the coastguard,unmatched_actor
+X0984,事故调查报告,2,0,a friend of the skipper,searched for and found saint peter unmanned,contacted the coastguard,unmatched_actor
+X1022,事故调查报告,0,0,a track worker,received safety briefings,working as part of a planned patrol,neither_name
+X1040,事故调查报告,1,0,the team leader,led rail repairs,taking measurements for the lengths of replacement rail,unmatched_actor
+X1040,事故调查报告,2,0,Other members of the team,fitting emergency clamp plates to lengths of rail,gave him first-aid treatment,one_name
+X1040,事故调查报告,2,1,Other members of the team,gave him first-aid treatment,called the emergency services,neither_name
+X1040,事故调查报告,3,0,The lookouts,warned the team of the approach of a southbound train,"gave another warning, for a northbound train",match
+X1047,事故调查报告,0,0,the driver,signed on duty,briefly applying the brakes,unmatched_actor
+X1047,事故调查报告,0,1,the driver,briefly applying the brakes,made an emergency brake application,unmatched_actor
+X1047,事故调查报告,0,2,the driver,made an emergency brake application,underwent drug and alcohol tests,unmatched_actor

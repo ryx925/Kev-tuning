@@ -1,0 +1,5 @@
+{
+  "d": "After seeing historical outcomes but before additional held-out model results, validate ALL alignable nonliteral pairs on public 515 independently, report shared and partition-specific results. Do not fit to either held-out set.",
+  "add": "For sensitivity, apply the original guard recipe also to the validation-selected v2 alone at its exact unrounded threshold and require Qwen >= 0.5 both ways. Compare ROC-AUC on continuous scores. Same paired document resampling.",
+  "note": "No change to any primary model selection or goal."
+}

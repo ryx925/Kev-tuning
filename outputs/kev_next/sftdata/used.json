@@ -1,0 +1,29 @@
+{
+ "n": 245,
+ "votes": {
+  "Y": 90,
+  "N": 74,
+  "X": 65,
+  "D": 16
+ },
+ "status": {
+  "ok": 162,
+  "ambiguous": 81,
+  "duplicate": 2
+ },
+ "counts": [
+  73,
+  89
+ ],
+ "docs": 92,
+ "by_origin": {
+  "official": {
+   "N": 35,
+   "Y": 35
+  },
+  "supplemental": {
+   "Y": 54,
+   "N": 38
+  }
+ }
+}

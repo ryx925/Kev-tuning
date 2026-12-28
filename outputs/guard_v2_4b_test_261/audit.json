@@ -1,0 +1,18 @@
+{
+ "test_sha": "2eedef7e9ea524c0efb0aa107c213226baddda1cfdd6b754b7791353eb310c7b",
+ "adapter": "97efe1800afac25bc3a25f5f25cf17b52af64930cbce71acbe2a9d17bca8f3ea",
+ "predictions_sha": "d4a4363dd43b5ca5ab1540b3f31da6b1c6093982ab35b7ed4eb890f5e5118cfd",
+ "locked": "5e2a28e03ef7319fc4d811d7f452ab675423673f7f5d1070bd9297d4c0ad798d",
+ "n": 261,
+ "votes": {
+  "Y": 86,
+  "X": 76,
+  "N": 35,
+  "D": 15,
+  "U": 1
+ },
+ "docs_with_pairs": 95,
+ "valid": 249,
+ "selection": "unchanged",
+ "agreement": "all decisions and replay summary match"
+}

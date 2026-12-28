@@ -1,0 +1,10 @@
+{
+ "frozen_v2.json": "5e2a28e03ef7319fc4d811d7f452ab675423673f7f5d1070bd9297d4c0ad798d",
+ "select_round.py": "46f43e98612e7bbca17a6302ea3405ce190af38c9c4caf3e0e1102a15ab1f6a8",
+ "plan.json": "7c7fa78eea3635f3ef8f19f077d33456e1e6334e0b089e1fea5521b7711eeaac",
+ "run/e1.json": "b8a213e1392dbe2babc4a7a6226ec09ca0814ac08bddfc5e72f47b6d0a3ba4cc",
+ "run/e2.json": "6eddda7417fc6f7fda65d768026a7e02b491bdd50260099c7724caa31b052962",
+ "research/frozen.json": "a4dad98947ebb2bdf92050afc9b78e34d109a88a877b72e37bf80a139101f4a9",
+ "research/strategy.py": "cd54df2f902f2de4e97c681d97420c883970e745bf81db666287f69592442991",
+ "v2_train.jsonl": "cf0c5c0f9863282504ce24d2a6b9db3f7c8815f2174b512e69732ed26cd7431f"
+}

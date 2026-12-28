@@ -1,0 +1,241 @@
+{
+  "dataset": "activity_chains_cross_genre_20261226",
+  "annotation_status": "model preannotations, partially reviewed; not human gold",
+  "selection": "Hold out all five source codes for a 200-record cross-source evaluation. Grouped by provenance, not annotation results.",
+  "generalization_sources": {
+    "bike": 18,
+    "maib": 15,
+    "pf": 15,
+    "raib": 32,
+    "wn": 120
+  },
+  "supplemental_sources": {
+    "aaib": 25,
+    "aud": 153,
+    "bac": 150,
+    "kl": 17,
+    "mtd": 35,
+    "ntsb": 28,
+    "sam": 12,
+    "tifu": 150,
+    "voa": 280
+  },
+  "generalization": {
+    "records": 200,
+    "word_count": 69362,
+    "empty": 12,
+    "with_edges": 135,
+    "with_5plus_node_chain": 49,
+    "chains": 571,
+    "nodes": 1223,
+    "edges": 652,
+    "with_travel_attributes": 139
+  },
+  "supplemental": {
+    "records": 850,
+    "word_count": 347078,
+    "empty": 23,
+    "with_edges": 738,
+    "with_5plus_node_chain": 395,
+    "chains": 2639,
+    "nodes": 7111,
+    "edges": 4472,
+    "with_travel_attributes": 717
+  },
+  "public_supplemental": {
+    "records": 515,
+    "word_count": 207444,
+    "empty": 23,
+    "with_edges": 409,
+    "with_5plus_node_chain": 164,
+    "chains": 1594,
+    "nodes": 3533,
+    "edges": 1939,
+    "with_travel_attributes": 360
+  },
+  "restricted_supplemental": {
+    "records": 335,
+    "word_count": 139634,
+    "empty": 0,
+    "with_edges": 329,
+    "with_5plus_node_chain": 231,
+    "chains": 1045,
+    "nodes": 3578,
+    "edges": 2533,
+    "with_travel_attributes": 357
+  },
+  "full": {
+    "records": 1050,
+    "word_count": 416440,
+    "empty": 35,
+    "with_edges": 873,
+    "with_5plus_node_chain": 444,
+    "chains": 3210,
+    "nodes": 8334,
+    "edges": 5124,
+    "with_travel_attributes": 856
+  },
+  "generalization_by_group": {
+    "个人游记": {
+      "records": 33,
+      "word_count": 16651,
+      "empty": 0,
+      "with_edges": 32,
+      "with_5plus_node_chain": 29,
+      "chains": 71,
+      "nodes": 400,
+      "edges": 329,
+      "with_travel_attributes": 124
+    },
+    "事故调查报告": {
+      "records": 47,
+      "word_count": 13737,
+      "empty": 5,
+      "with_edges": 24,
+      "with_5plus_node_chain": 0,
+      "chains": 89,
+      "nodes": 128,
+      "edges": 39,
+      "with_travel_attributes": 3
+    },
+    "人物行程新闻": {
+      "records": 70,
+      "word_count": 24390,
+      "empty": 0,
+      "with_edges": 56,
+      "with_5plus_node_chain": 16,
+      "chains": 271,
+      "nodes": 496,
+      "edges": 225,
+      "with_travel_attributes": 12
+    },
+    "取消、延期或受阻": {
+      "records": 19,
+      "word_count": 5660,
+      "empty": 2,
+      "with_edges": 5,
+      "with_5plus_node_chain": 1,
+      "chains": 39,
+      "nodes": 55,
+      "edges": 16,
+      "with_travel_attributes": 0
+    },
+    "行程与活动预告": {
+      "records": 18,
+      "word_count": 4803,
+      "empty": 5,
+      "with_edges": 8,
+      "with_5plus_node_chain": 1,
+      "chains": 44,
+      "nodes": 67,
+      "edges": 23,
+      "with_travel_attributes": 0
+    },
+    "远程联系与转述": {
+      "records": 13,
+      "word_count": 4121,
+      "empty": 0,
+      "with_edges": 10,
+      "with_5plus_node_chain": 2,
+      "chains": 57,
+      "nodes": 77,
+      "edges": 20,
+      "with_travel_attributes": 0
+    }
+  },
+  "supplemental_by_group": {
+    "个人游记": {
+      "records": 217,
+      "word_count": 110178,
+      "empty": 0,
+      "with_edges": 215,
+      "with_5plus_node_chain": 153,
+      "chains": 563,
+      "nodes": 2108,
+      "edges": 1545,
+      "with_travel_attributes": 414
+    },
+    "事故调查报告": {
+      "records": 53,
+      "word_count": 12399,
+      "empty": 14,
+      "with_edges": 22,
+      "with_5plus_node_chain": 1,
+      "chains": 61,
+      "nodes": 108,
+      "edges": 47,
+      "with_travel_attributes": 3
+    },
+    "人物行程新闻": {
+      "records": 180,
+      "word_count": 72045,
+      "empty": 1,
+      "with_edges": 156,
+      "with_5plus_node_chain": 34,
+      "chains": 754,
+      "nodes": 1278,
+      "edges": 524,
+      "with_travel_attributes": 40
+    },
+    "取消、延期或受阻": {
+      "records": 31,
+      "word_count": 9306,
+      "empty": 2,
+      "with_edges": 17,
+      "with_5plus_node_chain": 0,
+      "chains": 92,
+      "nodes": 122,
+      "edges": 30,
+      "with_travel_attributes": 0
+    },
+    "现代个人生活日记": {
+      "records": 150,
+      "word_count": 61468,
+      "empty": 0,
+      "with_edges": 146,
+      "with_5plus_node_chain": 117,
+      "chains": 536,
+      "nodes": 1837,
+      "edges": 1301,
+      "with_travel_attributes": 75
+    },
+    "社交媒体长帖": {
+      "records": 150,
+      "word_count": 61051,
+      "empty": 0,
+      "with_edges": 149,
+      "with_5plus_node_chain": 86,
+      "chains": 418,
+      "nodes": 1367,
+      "edges": 949,
+      "with_travel_attributes": 185
+    },
+    "行程与活动预告": {
+      "records": 32,
+      "word_count": 7920,
+      "empty": 4,
+      "with_edges": 7,
+      "with_5plus_node_chain": 0,
+      "chains": 71,
+      "nodes": 82,
+      "edges": 11,
+      "with_travel_attributes": 0
+    },
+    "远程联系与转述": {
+      "records": 37,
+      "word_count": 12711,
+      "empty": 2,
+      "with_edges": 26,
+      "with_5plus_node_chain": 4,
+      "chains": 144,
+      "nodes": 209,
+      "edges": 65,
+      "with_travel_attributes": 0
+    }
+  },
+  "overlap_of_test_with_preexisting_150_length_matched_view": 29,
+  "reconstruction_sha256": {
+    "all_1050": "551273c35c8771a3bd0b6d29edcb7eeddf4347919d2ce396fd822c6e9e470dba",
+    "supplemental_850": "5fcf3cb0cdb00544336b03c21c8525cd2481b081ec87a174ce705cdb23f52ab3"
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "status": "public_only",
+  "provisional": false,
+  "scored": 715,
+  "declared": 1050,
+  "remaining": 335,
+  "restricted_missing": 335,
+  "partition_coverage": {
+    "generalization": {
+      "expected": 200,
+      "scored": 200,
+      "missing": 0
+    },
+    "public": {
+      "expected": 515,
+      "scored": 515,
+      "missing": 0
+    },
+    "restricted": {
+      "expected": 335,
+      "scored": 0,
+      "missing": 335
+    }
+  },
+  "genre_coverage": [
+    {
+      "genre": "个人游记",
+      "expected": 250,
+      "references_available": 215,
+      "scored": 215,
+      "generalization": 33,
+      "public": 182,
+      "restricted": 0,
+      "missing_references": 35,
+      "pending_predictions": 0,
+      "coverage": 0.86
+    },
+    {
+      "genre": "事故调查报告",
+      "expected": 100,
+      "references_available": 100,
+      "scored": 100,
+      "generalization": 47,
+      "public": 53,
+      "restricted": 0,
+      "missing_references": 0,
+      "pending_predictions": 0,
+      "coverage": 1.0
+    },
+    {
+      "genre": "人物行程新闻",
+      "expected": 250,
+      "references_available": 250,
+      "scored": 250,
+      "generalization": 70,
+      "public": 180,
+      "restricted": 0,
+      "missing_references": 0,
+      "pending_predictions": 0,
+      "coverage": 1.0
+    },
+    {
+      "genre": "取消、延期或受阻",
+      "expected": 50,
+      "references_available": 50,
+      "scored": 50,
+      "generalization": 19,
+      "public": 31,
+      "restricted": 0,
+      "missing_references": 0,
+      "pending_predictions": 0,
+      "coverage": 1.0
+    },
+    {
+      "genre": "行程与活动预告",
+      "expected": 50,
+      "references_available": 50,
+      "scored": 50,
+      "generalization": 18,
+      "public": 32,
+      "restricted": 0,
+      "missing_references": 0,
+      "pending_predictions": 0,
+      "coverage": 1.0
+    },
+    {
+      "genre": "远程联系与转述",
+      "expected": 50,
+      "references_available": 50,
+      "scored": 50,
+      "generalization": 13,
+      "public": 37,
+      "restricted": 0,
+      "missing_references": 0,
+      "pending_predictions": 0,
+      "coverage": 1.0
+    },
+    {
+      "genre": "现代个人生活日记",
+      "expected": 150,
+      "references_available": 0,
+      "scored": 0,
+      "generalization": 0,
+      "public": 0,
+      "restricted": 0,
+      "missing_references": 150,
+      "pending_predictions": 0,
+      "coverage": 0.0
+    },
+    {
+      "genre": "社交媒体长帖",
+      "expected": 150,
+      "references_available": 0,
+      "scored": 0,
+      "generalization": 0,
+      "public": 0,
+      "restricted": 0,
+      "missing_references": 150,
+      "pending_predictions": 0,
+      "coverage": 0.0
+    }
+  ],
+  "overall": {
+    "dimension": "overall",
+    "group": "all",
+    "n": 715,
+    "person_f1": 0.4640024405125076,
+    "activity_f1": 0.14996082213248146,
+    "travel_f1": 0.024543946932006632,
+    "time_f1": 0.2479666732791113,
+    "chain_order_f1": 0.250763440096584,
+    "overall_f1": 0.20246653807937343,
+    "content_f1": 0.2317831045550775,
+    "edge_only_f1": 0.028386050283860504,
+    "travel_mode_f1": 0.007285974499089253,
+    "travel_duration_f1": 0.0,
+    "travel_info_f1": 0.007029876977152899,
+    "activity_name_f1": 0.121061180292366,
+    "edge_unscoped_f1": 0.031224655312246552,
+    "activity_name_unscoped_f1": 0.14834867352463454,
+    "overall_low": 0.19164765639561473,
+    "overall_high": 0.21337467139354607,
+    "word_count": 276806,
+    "json_valid": 700,
+    "exact_match": 20,
+    "hit_token_limit": 0,
+    "new_tokens": 277041,
+    "gold_empty": 35,
+    "empty_correct": 20,
+    "empty_false_positive": 15,
+    "empty_invalid": 0,
+    "nonempty_missed": 101,
+    "nonempty_invalid": 15,
+    "graph_issue": 4,
+    "noncanonical_chains": 1,
+    "duplicate_ids": 0,
+    "invalid_edge_references": 4,
+    "adjacency_errors": 5,
+    "reversed_identical_names": 0,
+    "aliases": 39,
+    "ref_chains": 2165,
+    "ref_nodes": 4756,
+    "ref_edges": 2591,
+    "pred_chains": 2142,
+    "pred_nodes": 4479,
+    "pred_edges": 2341,
+    "valid_rate": 0.9790209790209791,
+    "invalid": 15,
+    "parse_errors": 10,
+    "schema_errors": 5,
+    "empty_false_positive_rate": 0.42857142857142855,
+    "empty_failure_rate": 0.42857142857142855,
+    "nonempty_miss_rate": 0.17058823529411765,
+    "mean_new_tokens": 387.46993006993006,
+    "scope": "all",
+    "category": "all",
+    "provisional": 0,
+    "overall_tp": 3464,
+    "overall_predicted": 16459,
+    "overall_gold": 17759,
+    "overall_precision": 0.21046236101828786,
+    "overall_recall": 0.19505602792950053,
+    "nonempty": 680,
+    "nonempty_valid_empty_rate": 0.14852941176470588
+  },
+  "metrics": {
+    "person": {
+      "tp": 1521,
+      "predicted": 3298,
+      "gold": 3258,
+      "precision": 0.46118859915100063,
+      "recall": 0.46685082872928174,
+      "f1": 0.4640024405125076
+    },
+    "activity": {
+      "tp": 1244,
+      "predicted": 8060,
+      "gold": 8531,
+      "precision": 0.1543424317617866,
+      "recall": 0.1458211229633103,
+      "f1": 0.14996082213248146
+    },
+    "travel": {
+      "tp": 74,
+      "predicted": 2940,
+      "gold": 3090,
+      "precision": 0.025170068027210883,
+      "recall": 0.02394822006472492,
+      "f1": 0.024543946932006632
+    },
+    "time": {
+      "tp": 625,
+      "predicted": 2161,
+      "gold": 2880,
+      "precision": 0.2892179546506247,
+      "recall": 0.2170138888888889,
+      "f1": 0.2479666732791113
+    },
+    "chain_order": {
+      "tp": 3531,
+      "predicted": 13131,
+      "gold": 15031,
+      "precision": 0.26890564313456705,
+      "recall": 0.23491451001264055,
+      "f1": 0.250763440096584
+    },
+    "overall": {
+      "tp": 3464,
+      "predicted": 16459,
+      "gold": 17759,
+      "precision": 0.21046236101828786,
+      "recall": 0.19505602792950053,
+      "f1": 0.20246653807937343
+    },
+    "content": {
+      "tp": 3394,
+      "predicted": 14118,
+      "gold": 15168,
+      "precision": 0.24040232327525146,
+      "recall": 0.22376054852320676,
+      "f1": 0.2317831045550775
+    },
+    "edge_only": {
+      "tp": 70,
+      "predicted": 2341,
+      "gold": 2591,
+      "precision": 0.0299017513882956,
+      "recall": 0.027016595908915475,
+      "f1": 0.028386050283860504
+    },
+    "travel_mode": {
+      "tp": 4,
+      "predicted": 599,
+      "gold": 499,
+      "precision": 0.00667779632721202,
+      "recall": 0.008016032064128256,
+      "f1": 0.007285974499089253
+    },
+    "travel_duration": {
+      "tp": 0,
+      "predicted": 23,
+      "gold": 17,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "travel_info": {
+      "tp": 4,
+      "predicted": 622,
+      "gold": 516,
+      "precision": 0.006430868167202572,
+      "recall": 0.007751937984496124,
+      "f1": 0.007029876977152899
+    },
+    "activity_name": {
+      "tp": 559,
+      "predicted": 4479,
+      "gold": 4756,
+      "precision": 0.12480464389372628,
+      "recall": 0.11753574432296048,
+      "f1": 0.121061180292366
+    },
+    "edge_unscoped": {
+      "tp": 77,
+      "predicted": 2341,
+      "gold": 2591,
+      "precision": 0.03289192652712516,
+      "recall": 0.029718255499807025,
+      "f1": 0.031224655312246552
+    },
+    "activity_name_unscoped": {
+      "tp": 685,
+      "predicted": 4479,
+      "gold": 4756,
+      "precision": 0.15293592319714222,
+      "recall": 0.14402859545836838,
+      "f1": 0.14834867352463454
+    }
+  },
+  "annotation_status": "model preannotations, partially reviewed; not human gold",
+  "aggregation": "Strict adjacent micro F1. Each ID counted once. Invalid output contributes no prediction facts.",
+  "uncertainty": {
+    "level": 0.95,
+    "method": "Within-group passage percentile bootstrap, F1 only",
+    "replicates": 5000,
+    "seed": 20261227,
+    "caveat": "No CI if reference support is zero. No uncertainty for source or sampling seed."
+  },
+  "group_rules": {
+    "scope": "all, generalization, public, restricted (if available) or supplemental",
+    "partition": "generalization vs public vs restricted; split=generalization vs supplemental",
+    "category": "The group within a scope, with all for scope totals",
+    "text_length": "Fixed original threshold. short <=311 words, long >=312",
+    "long_chain": "5plus if any reference chain has at least five nodes",
+    "empty": "No reference chains. Valid empty and invalid predictions kept separate."
+  },
+  "diagnostics": {
+    "empty_false_positive_rate": "valid nonempty predictions / all empty references",
+    "nonempty_miss_rate": "valid empty or invalid / all nonempty references",
+    "nonempty_valid_empty_rate": "valid empty / all nonempty references",
+    "graph_issue": "Any structural warning except alias matching",
+    "invalid_ids": [
+      "X0184",
+      "X0201",
+      "X0281",
+      "X0336",
+      "X0378",
+      "X0383",
+      "X0113",
+      "X0161",
+      "X0223",
+      "X0314",
+      "X0358",
+      "X0469",
+      "X0486",
+      "X0571",
+      "X0629"
+    ],
+    "hit_limit_ids": [],
+    "empty_false_positive_ids": [
+      "X0102",
+      "X0169",
+      "X0289",
+      "X0494",
+      "X0558",
+      "X0038",
+      "X0203",
+      "X0473",
+      "X0490",
+      "X0687",
+      "X0698",
+      "X0712",
+      "X0719",
+      "X0857",
+      "X0992"
+    ]
+  }
+}

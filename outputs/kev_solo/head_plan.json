@@ -1,0 +1,20 @@
+{
+ "purpose": "Supplementary training-only optimization of the existing Kev pointer head. Distinct from the three prespecified runs. No fusion. Inspect development performance before frozen evaluation.",
+ "start": "../kev_v2/run/epoch1",
+ "optimizer": "AdamW",
+ "lr": 0.00003,
+ "steps": [
+  5,
+  15,
+  30,
+  60
+ ],
+ "seed": 1232,
+ "weights": {
+  "smoothed_ce": 1,
+  "pair": 0.15,
+  "pooled_top_decile": 0.35
+ },
+ "loss": "label smoothing .08. margin 1 on matched pairs. Across the 746 negatives, take the highest ceiling(10%) scores and require all 746 positives to exceed these scores by 1.5 via mean softplus. No model or label inputs beyond the Kev training data.",
+ "selection": "Take most TP on 135 original dev consensus cases with FPR and X pass both <= 10%, then least FP, X, and fewest updates. Also repeat under 5%. Compare with fixed NLI and v2. Never use test to choose which step."
+}

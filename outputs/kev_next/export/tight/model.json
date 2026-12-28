@@ -1,0 +1,16 @@
+{
+ "model": "jaredpalmer/kev-0.8b",
+ "base": "Qwen/Qwen3.5-0.8B-Base",
+ "revision": "dc7cdfe2ee4154fa7e30f5b51ca41bfa40174e68",
+ "run": "E2",
+ "preset": "tight",
+ "epoch": 80,
+ "threshold": 1.453125,
+ "rule": "accept iff logits[true]-logits[false] >= threshold",
+ "instruction": "Is the candidate an acceptable description of the same activity by this actor? Allow paraphrases and omitted incidental detail. Require the same core action, essential object, roles, completion and event scope. Reject unsupported additions.",
+ "sha": {
+  "adapter/adapter_model.safetensors": "2b8b0f0758d22751443f7b0a1c115d4347aadcee63fa16a13c3060024bf3320f",
+  "adapter/head.pt": "1af7ea3dda25355ab288a9d944c991e5a902a21e4ed7ef670811eb610af59653",
+  "adapter/adapter_config.json": "90d39b141be4b3564279be5405ac80397e6a4eedc64ca2d78a61cb9e7a54ca73"
+ }
+}
